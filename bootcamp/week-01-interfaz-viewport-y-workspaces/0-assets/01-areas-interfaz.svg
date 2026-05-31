@@ -1,0 +1,186 @@
+<svg width="800" height="480" viewBox="0 0 800 480" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="480" fill="#111111"/>
+
+  <!-- ── TOPBAR ── -->
+  <rect x="2" y="2" width="796" height="28" rx="2" fill="#1E1E1E" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="400" y="20" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="11" fill="#EA7600" font-weight="600">
+    TOPBAR
+  </text>
+  <text x="400" y="20" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="11" fill="#EA7600" font-weight="600" dy="0"/>
+  <!-- workspace tabs mock -->
+  <rect x="10" y="6" width="48" height="16" rx="2" fill="#EA7600" opacity="0.2"/>
+  <text x="34" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#EA7600">Layout</text>
+  <rect x="62" y="6" width="56" height="16" rx="2" fill="#2A2A2A"/>
+  <text x="90" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#666666">Modeling</text>
+  <rect x="122" y="6" width="54" height="16" rx="2" fill="#2A2A2A"/>
+  <text x="149" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#666666">Scripting</text>
+  <text x="190" y="18" font-family="'Segoe UI', sans-serif" font-size="8" fill="#444444">· · ·</text>
+
+  <!-- ── VIEWPORT HEADER ── -->
+  <rect x="2" y="31" width="553" height="22" fill="#1C1C1C" stroke="#333333" stroke-width="1"/>
+  <text x="10" y="46" font-family="'Segoe UI', sans-serif" font-size="9" fill="#777777">Object Mode ▾</text>
+  <text x="110" y="46" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">View  Select  Add  Object</text>
+  <!-- shading icons -->
+  <rect x="490" y="35" width="12" height="12" rx="2" fill="#333333"/>
+  <rect x="505" y="35" width="12" height="12" rx="2" fill="#EA7600" opacity="0.5"/>
+  <rect x="520" y="35" width="12" height="12" rx="2" fill="#333333"/>
+  <rect x="535" y="35" width="12" height="12" rx="2" fill="#333333"/>
+
+  <!-- ── TOOLBAR (T) ── -->
+  <rect x="2" y="54" width="28" height="350" fill="#1C1C1C" stroke="#333333" stroke-width="1"/>
+  <text x="16" y="230" text-anchor="middle" writing-mode="tb"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555" transform="rotate(-90, 16, 230)">
+    Toolbar · T
+  </text>
+  <!-- tool icons -->
+  <rect x="6" y="60" width="16" height="16" rx="2" fill="#EA7600" opacity="0.3"/>
+  <rect x="6" y="80" width="16" height="16" rx="2" fill="#2A2A2A"/>
+  <rect x="6" y="100" width="16" height="16" rx="2" fill="#2A2A2A"/>
+  <rect x="6" y="120" width="16" height="16" rx="2" fill="#2A2A2A"/>
+
+  <!-- ── 3D VIEWPORT ── -->
+  <rect x="31" y="54" width="452" height="350" fill="#232323" stroke="#2E2E2E" stroke-width="1"/>
+  <!-- Grid lines -->
+  <line x1="31" y1="229" x2="483" y2="229" stroke="#2A2A2A" stroke-width="0.8"/>
+  <line x1="257" y1="54" x2="257" y2="404" stroke="#2A2A2A" stroke-width="0.8"/>
+  <!-- Isometric cube in viewport -->
+  <g transform="translate(257, 229)">
+    <!-- Left face -->
+    <polygon points="-45,0 0,26 0,78 -45,52" fill="#111111" stroke="#EA7600" stroke-width="1.5"/>
+    <!-- Right face -->
+    <polygon points="45,0 45,52 0,78 0,26" fill="#1F1000" stroke="#EA7600" stroke-width="1.5"/>
+    <!-- Top face -->
+    <polygon points="0,-52 45,0 0,26 -45,0" fill="#292929" stroke="#EA7600" stroke-width="1.5"/>
+    <!-- Center edges -->
+    <line x1="0" y1="-52" x2="0" y2="26" stroke="#EA7600" stroke-width="0.8" opacity="0.4"/>
+    <line x1="0" y1="26" x2="45" y2="0" stroke="#EA7600" stroke-width="0.8" opacity="0.4"/>
+    <line x1="0" y1="26" x2="-45" y2="0" stroke="#EA7600" stroke-width="0.8" opacity="0.4"/>
+    <!-- Origin dot -->
+    <circle cx="0" cy="26" r="3" fill="#EA7600" opacity="0.6"/>
+  </g>
+  <!-- Viewport label -->
+  <text x="257" y="356" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="13" fill="#EA7600" font-weight="700">
+    3D VIEWPORT
+  </text>
+  <text x="257" y="374" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="10" fill="#555555">
+    Área principal de trabajo · Orbit, Pan, Zoom
+  </text>
+  <!-- Axis gizmo -->
+  <g transform="translate(456, 80)">
+    <circle r="16" fill="#1A1A1A" stroke="#2E2E2E" stroke-width="1"/>
+    <line x1="0" y1="0" x2="10" y2="5" stroke="#EA4444" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="-10" y2="5" stroke="#44AA44" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0" y2="-12" stroke="#4488EA" stroke-width="1.5"/>
+    <text x="13" y="9" font-family="sans-serif" font-size="7" fill="#EA4444">X</text>
+    <text x="-20" y="9" font-family="sans-serif" font-size="7" fill="#44AA44">Y</text>
+    <text x="-4" y="-14" font-family="sans-serif" font-size="7" fill="#4488EA">Z</text>
+  </g>
+
+  <!-- ── SIDEBAR (N) ── -->
+  <rect x="484" y="54" width="70" height="350" fill="#1C1C1C" stroke="#333333" stroke-width="1"/>
+  <text x="519" y="200" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600" font-weight="600"
+    transform="rotate(-90, 519, 200)">Sidebar · N</text>
+  <text x="494" y="75" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">Item</text>
+  <text x="516" y="75" font-family="'Segoe UI', sans-serif" font-size="8" fill="#777777">Tool</text>
+  <text x="538" y="75" font-family="'Segoe UI', sans-serif" font-size="8" fill="#777777">View</text>
+  <line x1="488" y1="79" x2="550" y2="79" stroke="#333333" stroke-width="0.5"/>
+  <text x="492" y="92" font-family="'Segoe UI', sans-serif" font-size="7" fill="#555555">Location</text>
+  <text x="492" y="104" font-family="'Segoe UI', sans-serif" font-size="7" fill="#444444">X  0.000</text>
+  <text x="492" y="114" font-family="'Segoe UI', sans-serif" font-size="7" fill="#444444">Y  0.000</text>
+  <text x="492" y="124" font-family="'Segoe UI', sans-serif" font-size="7" fill="#444444">Z  0.000</text>
+
+  <!-- ── OUTLINER ── -->
+  <rect x="556" y="31" width="242" height="155" fill="#1C1C1C" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="677" y="52" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#EA7600" font-weight="700">
+    OUTLINER
+  </text>
+  <text x="677" y="66" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="9" fill="#555555">
+    Jerarquía de la escena
+  </text>
+  <line x1="564" y1="70" x2="790" y2="70" stroke="#333333" stroke-width="0.5"/>
+  <text x="568" y="84" font-family="'Courier New', monospace" font-size="9" fill="#777777">▸ Scene</text>
+  <text x="576" y="97" font-family="'Courier New', monospace" font-size="9" fill="#666666">▸ Collection</text>
+  <text x="590" y="110" font-family="'Courier New', monospace" font-size="9" fill="#EA7600">  Cube</text>
+  <text x="590" y="122" font-family="'Courier New', monospace" font-size="9" fill="#555555">  Light</text>
+  <text x="590" y="134" font-family="'Courier New', monospace" font-size="9" fill="#555555">  Camera</text>
+  <!-- Eye/camera/render icons -->
+  <text x="750" y="110" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">👁 📷 🎬</text>
+
+  <!-- ── PROPERTIES ── -->
+  <rect x="556" y="187" width="242" height="217" fill="#1C1C1C" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="677" y="208" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#EA7600" font-weight="700">
+    PROPERTIES
+  </text>
+  <text x="677" y="222" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="9" fill="#555555">
+    Pestañas de propiedades del objeto activo
+  </text>
+  <!-- Property tab icons vertical -->
+  <line x1="564" y1="226" x2="790" y2="226" stroke="#333333" stroke-width="0.5"/>
+  <!-- Icon tabs vertical strip -->
+  <rect x="558" y="229" width="20" height="170" fill="#161616"/>
+  <!-- Individual tab icons -->
+  <rect x="561" y="232" width="14" height="14" rx="2" fill="#2A2A2A"/>
+  <rect x="561" y="249" width="14" height="14" rx="2" fill="#2A2A2A"/>
+  <rect x="561" y="266" width="14" height="14" rx="2" fill="#2A2A2A"/>
+  <rect x="561" y="283" width="14" height="14" rx="2" fill="#EA7600" opacity="0.5"/>
+  <rect x="561" y="300" width="14" height="14" rx="2" fill="#2A2A2A"/>
+  <rect x="561" y="317" width="14" height="14" rx="2" fill="#2A2A2A"/>
+  <rect x="561" y="334" width="14" height="14" rx="2" fill="#2A2A2A"/>
+  <!-- Tab labels -->
+  <text x="584" y="244" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">Render</text>
+  <text x="584" y="261" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">Output</text>
+  <text x="584" y="278" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">Scene</text>
+  <text x="584" y="295" font-family="'Segoe UI', sans-serif" font-size="8" fill="#EA7600">Object ←activo</text>
+  <text x="584" y="312" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">Modifier</text>
+  <text x="584" y="329" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">Material</text>
+  <text x="584" y="346" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">···</text>
+
+  <!-- ── TIMELINE ── -->
+  <rect x="2" y="405" width="553" height="73" fill="#1C1C1C" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="278" y="426" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#EA7600" font-weight="700">
+    TIMELINE
+  </text>
+  <text x="278" y="441" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="9" fill="#555555">
+    Animación · Keyframes · Reproducción
+  </text>
+  <!-- Playback controls -->
+  <text x="278" y="464" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="14" fill="#555555">
+    ⏮  ⏪  ⏯  ⏩  ⏭
+  </text>
+  <!-- Timeline bar -->
+  <rect x="10" y="447" width="540" height="6" rx="3" fill="#2A2A2A"/>
+  <rect x="10" y="447" width="180" height="6" rx="3" fill="#333333"/>
+  <!-- Current frame marker -->
+  <line x1="190" y1="442" x2="190" y2="454" stroke="#EA7600" stroke-width="2"/>
+
+  <!-- ── AREA LABELS (external callouts) ── -->
+  <!-- Label: Topbar -->
+  <line x1="400" y1="30" x2="400" y2="43" stroke="#EA7600" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- Legend -->
+  <rect x="2" y="450" width="553" height="28" rx="0" fill="#141414"/>
+  <rect x="556" y="405" width="242" height="73" fill="#141414" stroke="#333333" stroke-width="1"/>
+  <text x="677" y="430" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="10" fill="#EA7600" font-weight="600">
+    bpy — Acceso rápido
+  </text>
+  <text x="677" y="446" text-anchor="middle"
+    font-family="'Courier New', monospace" font-size="8.5" fill="#555555">bpy.context.scene</text>
+  <text x="677" y="460" text-anchor="middle"
+    font-family="'Courier New', monospace" font-size="8.5" fill="#555555">bpy.data.objects</text>
+  <text x="677" y="474" text-anchor="middle"
+    font-family="'Courier New', monospace" font-size="8.5" fill="#555555">bpy.context.active_object</text>
+</svg>

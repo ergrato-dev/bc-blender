@@ -1,0 +1,151 @@
+<svg width="800" height="300" viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="300" fill="#111111"/>
+
+  <!-- Title -->
+  <text x="400" y="26" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#EA7600">
+    NAVEGACIÓN EN EL VIEWPORT 3D
+  </text>
+
+  <!-- Dividers between panels -->
+  <line x1="267" y1="40" x2="267" y2="290" stroke="#2A2A2A" stroke-width="1"/>
+  <line x1="534" y1="40" x2="534" y2="290" stroke="#2A2A2A" stroke-width="1"/>
+
+  <!-- ═══ PANEL 1: ORBIT ═══ -->
+  <text x="133" y="58" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">
+    ORBIT
+  </text>
+  <text x="133" y="72" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="10" fill="#555555">
+    Rotar la vista
+  </text>
+
+  <!-- Sphere -->
+  <circle cx="133" cy="172" r="46" fill="#1E1E1E" stroke="#333333" stroke-width="1.5"/>
+  <!-- Isometric cube inside -->
+  <polygon points="133,142 158,157 133,172 108,157" fill="#222222" stroke="#EA7600" stroke-width="1.5"/>
+  <polygon points="158,157 158,187 133,202 133,172" fill="#0D0D0D" stroke="#EA7600" stroke-width="1.5"/>
+  <polygon points="108,157 133,172 133,202 108,187" fill="#191919" stroke="#EA7600" stroke-width="1.5"/>
+
+  <!-- Orbit arc arrows -->
+  <!-- Top arc -->
+  <path d="M 88,132 A 60,60 0 0 1 178,132" fill="none" stroke="#EA7600" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="178,132 170,126 175,138" fill="#EA7600"/>
+  <!-- Bottom arc (opposite direction) -->
+  <path d="M 178,212 A 60,60 0 0 1 88,212" fill="none" stroke="#EA7600" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="88,212 96,218 91,206" fill="#EA7600"/>
+
+  <!-- Shortcut badges -->
+  <rect x="62" y="234" width="142" height="20" rx="3" fill="#1C1C1C" stroke="#EA7600" stroke-width="1"/>
+  <text x="133" y="248" text-anchor="middle"
+    font-family="'Courier New', monospace" font-size="10" fill="#EA7600">MMB drag</text>
+
+  <rect x="62" y="258" width="142" height="18" rx="3" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="133" y="271" text-anchor="middle"
+    font-family="'Courier New', monospace" font-size="9" fill="#555555">Numpad 4/6/8/2</text>
+
+  <text x="133" y="292" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">
+    Gira la cámara alrededor de la escena
+  </text>
+
+  <!-- ═══ PANEL 2: PAN ═══ -->
+  <text x="400" y="58" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">
+    PAN
+  </text>
+  <text x="400" y="72" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="10" fill="#555555">
+    Desplazar la vista
+  </text>
+
+  <!-- Grid representing the viewport -->
+  <rect x="320" y="110" width="160" height="120" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1"/>
+  <line x1="320" y1="130" x2="480" y2="130" stroke="#2A2A2A" stroke-width="0.5"/>
+  <line x1="320" y1="150" x2="480" y2="150" stroke="#2A2A2A" stroke-width="0.5"/>
+  <line x1="320" y1="170" x2="480" y2="170" stroke="#2A2A2A" stroke-width="0.5"/>
+  <line x1="320" y1="190" x2="480" y2="190" stroke="#2A2A2A" stroke-width="0.5"/>
+  <line x1="320" y1="210" x2="480" y2="210" stroke="#2A2A2A" stroke-width="0.5"/>
+  <line x1="350" y1="110" x2="350" y2="230" stroke="#2A2A2A" stroke-width="0.5"/>
+  <line x1="380" y1="110" x2="380" y2="230" stroke="#2A2A2A" stroke-width="0.5"/>
+  <line x1="410" y1="110" x2="410" y2="230" stroke="#2A2A2A" stroke-width="0.5"/>
+  <line x1="440" y1="110" x2="440" y2="230" stroke="#2A2A2A" stroke-width="0.5"/>
+  <line x1="470" y1="110" x2="470" y2="230" stroke="#2A2A2A" stroke-width="0.5"/>
+  <!-- Object on grid (small cube) -->
+  <rect x="380" y="150" width="40" height="40" fill="#1C1C1C" stroke="#EA7600" stroke-width="1.5"/>
+  <!-- Pan arrows -->
+  <!-- Right arrow -->
+  <line x1="425" y1="170" x2="500" y2="170" stroke="#EA7600" stroke-width="2.5"/>
+  <polygon points="500,170 490,164 490,176" fill="#EA7600"/>
+  <!-- Left arrow -->
+  <line x1="375" y1="170" x2="300" y2="170" stroke="#EA7600" stroke-width="2.5" stroke-dasharray="4,3"/>
+  <polygon points="300,170 310,164 310,176" fill="#EA7600" opacity="0.5"/>
+  <!-- Down arrow -->
+  <line x1="400" y1="195" x2="400" y2="260" stroke="#EA7600" stroke-width="2.5"/>
+  <polygon points="400,260 394,250 406,250" fill="#EA7600"/>
+  <!-- Up arrow -->
+  <line x1="400" y1="145" x2="400" y2="95" stroke="#EA7600" stroke-width="2.5" stroke-dasharray="4,3"/>
+  <polygon points="400,95 394,105 406,105" fill="#EA7600" opacity="0.5"/>
+
+  <!-- Shortcut badges -->
+  <rect x="329" y="234" width="142" height="20" rx="3" fill="#1C1C1C" stroke="#EA7600" stroke-width="1"/>
+  <text x="400" y="248" text-anchor="middle"
+    font-family="'Courier New', monospace" font-size="10" fill="#EA7600">Shift + MMB drag</text>
+
+  <text x="400" y="292" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">
+    Desliza la vista sin rotar
+  </text>
+
+  <!-- ═══ PANEL 3: ZOOM ═══ -->
+  <text x="667" y="58" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">
+    ZOOM
+  </text>
+  <text x="667" y="72" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="10" fill="#555555">
+    Acercar / Alejar
+  </text>
+
+  <!-- Zoom out state (small object) -->
+  <rect x="548" y="105" width="22" height="22" fill="#1A1A1A" stroke="#555555" stroke-width="1"/>
+  <text x="559" y="144" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#444444">Alejado</text>
+
+  <!-- Zoom arrows (converging inward) -->
+  <line x1="580" y1="116" x2="630" y2="152" stroke="#EA7600" stroke-width="2"/>
+  <polygon points="630,152 618,150 624,140" fill="#EA7600"/>
+  <line x1="754" y1="116" x2="704" y2="152" stroke="#EA7600" stroke-width="2"/>
+  <polygon points="704,152 716,150 710,140" fill="#EA7600"/>
+  <line x1="667" y1="96" x2="667" y2="142" stroke="#EA7600" stroke-width="2"/>
+  <polygon points="667,142 661,130 673,130" fill="#EA7600"/>
+
+  <!-- Zoom in state (large object) -->
+  <rect x="627" y="152" width="80" height="80" fill="#1E1E1E" stroke="#EA7600" stroke-width="2"/>
+  <!-- Inner detail lines -->
+  <line x1="634" y1="175" x2="700" y2="175" stroke="#2E2E2E" stroke-width="0.8"/>
+  <line x1="634" y1="195" x2="700" y2="195" stroke="#2E2E2E" stroke-width="0.8"/>
+  <line x1="667" y1="159" x2="667" y2="225" stroke="#2E2E2E" stroke-width="0.8"/>
+  <text x="667" y="198" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">Zoom</text>
+  <text x="667" y="210" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">In</text>
+  <text x="775" y="144" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#444444">Acercado</text>
+
+  <!-- Diverging arrows (zoom out) -->
+  <line x1="620" y1="240" x2="576" y2="262" stroke="#EA7600" stroke-width="1.5" opacity="0.4" stroke-dasharray="3,3"/>
+  <line x1="714" y1="240" x2="758" y2="262" stroke="#EA7600" stroke-width="1.5" opacity="0.4" stroke-dasharray="3,3"/>
+
+  <!-- Shortcut badges -->
+  <rect x="596" y="246" width="142" height="20" rx="3" fill="#1C1C1C" stroke="#EA7600" stroke-width="1"/>
+  <text x="667" y="260" text-anchor="middle"
+    font-family="'Courier New', monospace" font-size="10" fill="#EA7600">Scroll wheel</text>
+
+  <rect x="596" y="268" width="142" height="18" rx="3" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="667" y="281" text-anchor="middle"
+    font-family="'Courier New', monospace" font-size="9" fill="#555555">Ctrl + MMB drag</text>
+
+  <text x="667" y="296" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">
+    Acerca o aleja la vista
+  </text>
+</svg>

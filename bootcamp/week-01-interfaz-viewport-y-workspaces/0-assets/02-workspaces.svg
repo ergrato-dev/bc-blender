@@ -1,0 +1,127 @@
+<svg width="800" height="300" viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="300" fill="#111111"/>
+
+  <!-- Title -->
+  <text x="400" y="28" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#EA7600">
+    WORKSPACES DE BLENDER 5
+  </text>
+  <text x="400" y="44" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="10" fill="#555555">
+    Cada workspace es una disposición de áreas optimizada para una tarea específica
+  </text>
+
+  <!-- Tabs row -->
+  <rect x="2" y="54" width="796" height="30" rx="2" fill="#1A1A1A"/>
+
+  <!-- Workspace tabs -->
+  <!-- Layout (active) -->
+  <rect x="6" y="56" width="58" height="26" rx="3" fill="#EA7600" opacity="0.25" stroke="#EA7600" stroke-width="1"/>
+  <text x="35" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600" font-weight="700">Layout</text>
+  <!-- Modeling -->
+  <rect x="67" y="59" width="62" height="20" rx="2" fill="#222222"/>
+  <text x="98" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Modeling</text>
+  <!-- Sculpting -->
+  <rect x="132" y="59" width="58" height="20" rx="2" fill="#222222"/>
+  <text x="161" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Sculpting</text>
+  <!-- UV Editing -->
+  <rect x="193" y="59" width="64" height="20" rx="2" fill="#222222"/>
+  <text x="225" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">UV Editing</text>
+  <!-- Shading -->
+  <rect x="260" y="59" width="52" height="20" rx="2" fill="#222222"/>
+  <text x="286" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Shading</text>
+  <!-- Animation -->
+  <rect x="315" y="59" width="64" height="20" rx="2" fill="#222222"/>
+  <text x="347" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Animation</text>
+  <!-- Rendering -->
+  <rect x="382" y="59" width="62" height="20" rx="2" fill="#222222"/>
+  <text x="413" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Rendering</text>
+  <!-- Compositing -->
+  <rect x="447" y="59" width="72" height="20" rx="2" fill="#222222"/>
+  <text x="483" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Compositing</text>
+  <!-- Geometry Nodes -->
+  <rect x="522" y="59" width="88" height="20" rx="2" fill="#222222"/>
+  <text x="566" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Geometry Nodes</text>
+  <!-- Scripting (TD highlight) -->
+  <rect x="613" y="56" width="60" height="26" rx="3" fill="#EA7600" opacity="0.1" stroke="#EA7600" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="643" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">Scripting</text>
+  <!-- TD badge -->
+  <rect x="675" y="57" width="22" height="14" rx="3" fill="#EA7600"/>
+  <text x="686" y="68" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="7" fill="#000000" font-weight="700">TD</text>
+
+  <!-- Workspace cards (2 rows × 4 cols + 2) -->
+  <!-- Row 1 -->
+  <!-- Layout -->
+  <rect x="6" y="92" width="183" height="88" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="97" y="112" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#CCCCCC" font-weight="600">Layout</text>
+  <line x1="14" y1="116" x2="181" y2="116" stroke="#2E2E2E" stroke-width="0.5"/>
+  <text x="97" y="130" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Vista general de la escena.</text>
+  <text x="97" y="143" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Mover, organizar, componer.</text>
+  <text x="97" y="156" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">→ 90% del tiempo del artista</text>
+  <text x="97" y="170" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">Shortcut: Ctrl+PageUp/Down</text>
+
+  <!-- Modeling -->
+  <rect x="196" y="92" width="183" height="88" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="287" y="112" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#CCCCCC" font-weight="600">Modeling</text>
+  <line x1="204" y1="116" x2="371" y2="116" stroke="#2E2E2E" stroke-width="0.5"/>
+  <text x="287" y="130" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Viewport en Edit Mode.</text>
+  <text x="287" y="143" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Edición de geometría 3D.</text>
+  <text x="287" y="156" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">→ El modelador 3D</text>
+  <text x="287" y="170" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">bpy.ops.mesh.*</text>
+
+  <!-- Sculpting -->
+  <rect x="386" y="92" width="183" height="88" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="477" y="112" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#CCCCCC" font-weight="600">Sculpting</text>
+  <line x1="394" y1="116" x2="561" y2="116" stroke="#2E2E2E" stroke-width="0.5"/>
+  <text x="477" y="130" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Sculpt Mode + pinceles.</text>
+  <text x="477" y="143" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Modelado orgánico.</text>
+  <text x="477" y="156" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">→ El escultor / concept artist</text>
+  <text x="477" y="170" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">bpy.ops.sculpt.*</text>
+
+  <!-- Shading -->
+  <rect x="576" y="92" width="218" height="88" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="685" y="112" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#CCCCCC" font-weight="600">Shading</text>
+  <line x1="584" y1="116" x2="786" y2="116" stroke="#2E2E2E" stroke-width="0.5"/>
+  <text x="685" y="130" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Viewport + Shader Editor.</text>
+  <text x="685" y="143" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Crear materiales con nodos.</text>
+  <text x="685" y="156" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">→ El look dev / shader artist</text>
+  <text x="685" y="170" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">bpy.data.materials / node_tree</text>
+
+  <!-- Row 2 -->
+  <!-- Animation -->
+  <rect x="6" y="188" width="183" height="88" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="97" y="208" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#CCCCCC" font-weight="600">Animation</text>
+  <line x1="14" y1="212" x2="181" y2="212" stroke="#2E2E2E" stroke-width="0.5"/>
+  <text x="97" y="226" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Timeline + Dope Sheet.</text>
+  <text x="97" y="239" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Keyframes y Graph Editor.</text>
+  <text x="97" y="252" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">→ El animador / rigger</text>
+  <text x="97" y="266" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">bpy.ops.anim.* / fcurves</text>
+
+  <!-- Compositing -->
+  <rect x="196" y="188" width="183" height="88" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="287" y="208" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#CCCCCC" font-weight="600">Compositing</text>
+  <line x1="204" y1="212" x2="371" y2="212" stroke="#2E2E2E" stroke-width="0.5"/>
+  <text x="287" y="226" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Node Editor de composición.</text>
+  <text x="287" y="239" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Post-producción y color.</text>
+  <text x="287" y="252" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">→ El compositor / colorista</text>
+  <text x="287" y="266" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">bpy.context.scene.node_tree</text>
+
+  <!-- Geometry Nodes -->
+  <rect x="386" y="188" width="183" height="88" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="477" y="208" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#CCCCCC" font-weight="600">Geometry Nodes</text>
+  <line x1="394" y1="212" x2="561" y2="212" stroke="#2E2E2E" stroke-width="0.5"/>
+  <text x="477" y="226" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Modificadores procedurales.</text>
+  <text x="477" y="239" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#666666">Geometría paramétrica.</text>
+  <text x="477" y="252" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">→ TD + artista procedural</text>
+  <text x="477" y="266" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">node_group / Semanas 19-20</text>
+
+  <!-- Scripting (highlighted) -->
+  <rect x="576" y="188" width="218" height="88" rx="4" fill="#1A0D00" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="685" y="208" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#EA7600" font-weight="700">Scripting ★ TD</text>
+  <line x1="584" y1="212" x2="786" y2="212" stroke="#EA7600" stroke-width="0.5" opacity="0.3"/>
+  <text x="685" y="226" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#888888">Text Editor + Python Console.</text>
+  <text x="685" y="239" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#888888">Escribe y ejecuta scripts.</text>
+  <text x="685" y="252" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">→ Tu workspace principal</text>
+  <text x="685" y="266" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#EA7600">import bpy  # Semana 09</text>
+</svg>
