@@ -1,0 +1,106 @@
+<svg width="800" height="320" viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="320" fill="#111111"/>
+  <text x="400" y="26" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#EA7600">
+    MIRROR Y ARRAY — SIMETRÍA Y REPETICIÓN
+  </text>
+
+  <line x1="400" y1="40" x2="400" y2="300" stroke="#2A2A2A" stroke-width="1"/>
+
+  <!-- ══ LEFT: MIRROR ══ -->
+  <text x="200" y="56" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#CCCCCC">MIRROR</text>
+  <text x="200" y="70" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">Modela la mitad → espejo automático</text>
+
+  <!-- Half object (what you model) -->
+  <g transform="translate(110, 170)">
+    <!-- Half shape left side -->
+    <path d="M 0,-60 L 0,-30 L -30,-30 L -30,30 L 0,30 L 0,60" fill="none" stroke="#EA7600" stroke-width="2"/>
+    <!-- Points -->
+    <circle cx="0" cy="-60" r="3" fill="#EA7600"/>
+    <circle cx="0" cy="-30" r="3" fill="#EA7600"/>
+    <circle cx="-30" cy="-30" r="3" fill="#EA7600"/>
+    <circle cx="-30" cy="30" r="3" fill="#EA7600"/>
+    <circle cx="0" cy="30" r="3" fill="#EA7600"/>
+    <circle cx="0" cy="60" r="3" fill="#EA7600"/>
+    <!-- Edit this side label -->
+    <text x="-40" y="-72" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#EA7600">Modelas aquí</text>
+  </g>
+
+  <!-- Mirror plane (vertical line at X=0) -->
+  <line x1="110" y1="90" x2="110" y2="250" stroke="#4488EA" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="110" y="84" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#4488EA">Plano X=0</text>
+  <text x="110" y="258" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#4488EA">(origen del objeto)</text>
+
+  <!-- Mirrored half -->
+  <g transform="translate(110, 170)">
+    <path d="M 0,-60 L 0,-30 L 30,-30 L 30,30 L 0,30 L 0,60" fill="none" stroke="#4488EA" stroke-width="2" stroke-dasharray="5,2"/>
+    <circle cx="0" cy="-60" r="3" fill="#4488EA"/>
+    <circle cx="0" cy="-30" r="3" fill="#4488EA"/>
+    <circle cx="30" cy="-30" r="3" fill="#4488EA"/>
+    <circle cx="30" cy="30" r="3" fill="#4488EA"/>
+    <circle cx="0" cy="30" r="3" fill="#4488EA"/>
+    <circle cx="0" cy="60" r="3" fill="#4488EA"/>
+    <text x="50" y="-72" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#4488EA">Mirror genera</text>
+  </g>
+
+  <!-- bpy Mirror -->
+  <rect x="14" y="272" width="372" height="38" rx="3" fill="#141414" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="200" y="286" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#EA7600">mod = obj.modifiers.new("Mirror", 'MIRROR')</text>
+  <text x="200" y="300" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#888888">mod.use_axis[0] = True  ·  mod.use_clip = True</text>
+
+  <!-- ══ RIGHT: ARRAY ══ -->
+  <text x="600" y="56" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#CCCCCC">ARRAY</text>
+  <text x="600" y="70" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">Un objeto → N repeticiones con offset</text>
+
+  <!-- Single element -->
+  <rect x="420" y="108" width="50" height="50" fill="#1A1A1A" stroke="#EA7600" stroke-width="2"/>
+  <text x="445" y="138" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">1</text>
+
+  <!-- Array copies -->
+  <rect x="480" y="108" width="50" height="50" fill="#1A1A1A" stroke="#EA7600" stroke-width="1.5" opacity="0.7"/>
+  <text x="505" y="138" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600" opacity="0.7">2</text>
+  <rect x="540" y="108" width="50" height="50" fill="#1A1A1A" stroke="#EA7600" stroke-width="1.5" opacity="0.5"/>
+  <text x="565" y="138" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600" opacity="0.5">3</text>
+  <rect x="600" y="108" width="50" height="50" fill="#1A1A1A" stroke="#EA7600" stroke-width="1.5" opacity="0.35"/>
+  <text x="625" y="138" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600" opacity="0.35">4</text>
+  <rect x="660" y="108" width="50" height="50" fill="#1A1A1A" stroke="#EA7600" stroke-width="1.5" opacity="0.2"/>
+  <text x="685" y="138" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600" opacity="0.2">5</text>
+
+  <!-- Offset arrow -->
+  <line x1="470" y1="172" x2="530" y2="172" stroke="#EA7600" stroke-width="1.5"/>
+  <polygon points="530,172 520,167 520,177" fill="#EA7600"/>
+  <text x="500" y="167" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#EA7600">offset X</text>
+
+  <!-- Count label -->
+  <text x="600" y="95" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">Count = 5</text>
+
+  <!-- 2D Grid array example -->
+  <text x="600" y="200" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" font-weight="600" fill="#CCCCCC">Array 2D (dos Array apilados)</text>
+
+  <!-- 3x3 grid -->
+  <g transform="translate(600, 235)">
+    <rect x="-90" y="-30" width="26" height="26" fill="#1A1000" stroke="#EA7600" stroke-width="1"/>
+    <rect x="-60" y="-30" width="26" height="26" fill="#1A1000" stroke="#EA7600" stroke-width="1"/>
+    <rect x="-30" y="-30" width="26" height="26" fill="#1A1000" stroke="#EA7600" stroke-width="1"/>
+    <rect x="-90" y="0"   width="26" height="26" fill="#1A1000" stroke="#EA7600" stroke-width="1"/>
+    <rect x="-60" y="0"   width="26" height="26" fill="#1A1000" stroke="#EA7600" stroke-width="1"/>
+    <rect x="-30" y="0"   width="26" height="26" fill="#1A1000" stroke="#EA7600" stroke-width="1"/>
+    <rect x="-90" y="30"  width="26" height="26" fill="#1A1000" stroke="#EA7600" stroke-width="1"/>
+    <rect x="-60" y="30"  width="26" height="26" fill="#1A1000" stroke="#EA7600" stroke-width="1"/>
+    <rect x="-30" y="30"  width="26" height="26" fill="#1A1000" stroke="#EA7600" stroke-width="1"/>
+    <text x="20" y="-12" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">Array X (3)</text>
+    <text x="20" y="18"  font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">+</text>
+    <text x="20" y="38"  font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">Array Y (3)</text>
+    <text x="20" y="52"  font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">= 3×3</text>
+  </g>
+
+  <!-- bpy Array -->
+  <rect x="414" y="272" width="372" height="38" rx="3" fill="#141414" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="600" y="286" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#EA7600">mod = obj.modifiers.new("Array", 'ARRAY')</text>
+  <text x="600" y="300" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#888888">mod.count = 5  ·  mod.relative_offset_displace[0] = 1.1</text>
+</svg>
