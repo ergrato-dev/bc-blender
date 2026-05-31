@@ -77,11 +77,13 @@ bootcamp/week-<NN>-<slug>/
 - **Fases 2–4 (semanas 9–36)**: Los ejercicios son scripts `.py` con código comentado
   para descomentar. Genera el contenido del `starter/script.py`.
 
+- **No crear `week-NN-header.svg`** — solo SVGs de contenido educativo (diagramas de teoría).
+
 - No generes la semana completa de una sola vez.
   Entrega en este orden y espera confirmación:
   1. Estructura + README + rubrica + glosario + recursos
   2. Archivos de 1-teoria/ (uno por uno)
   3. Carpetas de 2-ejercicios/ (una por una)
-  4. Proyecto en 3-proyecto/
+  4. Proyecto en 3-proyecto/ + SVGs de 0-assets/
 
 - Consulta siempre el `CLAUDE.md` del proyecto para verificar el tema exacto de la semana.

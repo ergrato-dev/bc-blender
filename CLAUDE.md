@@ -301,8 +301,7 @@ def get_selected_meshes(context: bpy.types.Context) -> list[bpy.types.Object]:
 ```
 0-assets/
 ├── 01-nombre-concepto.svg      ← numerados en orden de aparición en teoría
-├── 02-otro-concepto.svg
-└── week-NN-header.svg          ← header de la semana (sin número)
+└── 02-otro-concepto.svg
 ```
 
 Todo SVG debe estar vinculado en al menos un archivo de teoría o ejercicio.

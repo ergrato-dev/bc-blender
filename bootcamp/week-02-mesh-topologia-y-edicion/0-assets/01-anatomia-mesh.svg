@@ -1,0 +1,117 @@
+<svg width="800" height="320" viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="320" fill="#111111"/>
+
+  <text x="400" y="28" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#EA7600">
+    ANATOMÍA DEL MESH: VÉRTICES · ARISTAS · CARAS
+  </text>
+
+  <!-- Dividers -->
+  <line x1="267" y1="44" x2="267" y2="300" stroke="#2A2A2A" stroke-width="1"/>
+  <line x1="534" y1="44" x2="534" y2="300" stroke="#2A2A2A" stroke-width="1"/>
+
+  <!-- ═══ PANEL 1: VÉRTICES ═══ -->
+  <text x="133" y="60" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">VÉRTICE</text>
+  <text x="133" y="74" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">Punto en el espacio 3D (X, Y, Z)</text>
+
+  <!-- Scattered vertices -->
+  <circle cx="100" cy="130" r="5" fill="#EA7600"/>
+  <circle cx="166" cy="110" r="5" fill="#EA7600"/>
+  <circle cx="80"  cy="200" r="5" fill="#EA7600"/>
+  <circle cx="180" cy="190" r="5" fill="#EA7600"/>
+  <circle cx="133" cy="175" r="5" fill="#EA7600"/>
+  <circle cx="110" cy="155" r="5" fill="#666666" opacity="0.5"/>
+  <circle cx="155" cy="145" r="5" fill="#666666" opacity="0.5"/>
+
+  <!-- Coord label -->
+  <text x="170" y="107" font-family="'Courier New', monospace" font-size="8" fill="#555555">(x, y, z)</text>
+
+  <!-- bpy reference -->
+  <rect x="40" y="228" width="186" height="32" rx="3" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="133" y="242" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" fill="#EA7600">mesh.vertices[i].co</text>
+  <text x="133" y="254" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" fill="#555555">Vector(x, y, z)</text>
+
+  <text x="133" y="292" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">
+    Atajo: 1 → Vertex Select
+  </text>
+
+  <!-- ═══ PANEL 2: ARISTAS ═══ -->
+  <text x="400" y="60" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">ARISTA (EDGE)</text>
+  <text x="400" y="74" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">Segmento que conecta 2 vértices</text>
+
+  <!-- Wireframe cube (just edges) -->
+  <!-- Front face -->
+  <line x1="330" y1="120" x2="470" y2="120" stroke="#EA7600" stroke-width="2"/>
+  <line x1="470" y1="120" x2="470" y2="220" stroke="#EA7600" stroke-width="2"/>
+  <line x1="470" y1="220" x2="330" y2="220" stroke="#EA7600" stroke-width="2"/>
+  <line x1="330" y1="220" x2="330" y2="120" stroke="#EA7600" stroke-width="2"/>
+  <!-- Back face -->
+  <line x1="360" y1="100" x2="500" y2="100" stroke="#555555" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="500" y1="100" x2="500" y2="200" stroke="#555555" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="500" y1="200" x2="360" y2="200" stroke="#555555" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="360" y1="200" x2="360" y2="100" stroke="#555555" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- Connecting edges -->
+  <line x1="330" y1="120" x2="360" y2="100" stroke="#777777" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="470" y1="120" x2="500" y2="100" stroke="#777777" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="470" y1="220" x2="500" y2="200" stroke="#777777" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="330" y1="220" x2="360" y2="200" stroke="#777777" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- Vertices -->
+  <circle cx="330" cy="120" r="4" fill="#EA7600"/>
+  <circle cx="470" cy="120" r="4" fill="#EA7600"/>
+  <circle cx="470" cy="220" r="4" fill="#EA7600"/>
+  <circle cx="330" cy="220" r="4" fill="#EA7600"/>
+  <circle cx="360" cy="100" r="3" fill="#666666"/>
+  <circle cx="500" cy="100" r="3" fill="#666666"/>
+  <circle cx="500" cy="200" r="3" fill="#666666"/>
+  <circle cx="360" cy="200" r="3" fill="#666666"/>
+  <!-- Highlight one edge -->
+  <line x1="330" y1="120" x2="470" y2="120" stroke="#FFFFFF" stroke-width="3" opacity="0.3"/>
+  <text x="400" y="112" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#CCCCCC">arista</text>
+
+  <rect x="307" y="228" width="186" height="32" rx="3" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="400" y="242" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" fill="#EA7600">mesh.edges[i].vertices</text>
+  <text x="400" y="254" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" fill="#555555">(v1_index, v2_index)</text>
+
+  <text x="400" y="292" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">
+    Atajo: 2 → Edge Select · Alt+Click → Loop
+  </text>
+
+  <!-- ═══ PANEL 3: CARAS ═══ -->
+  <text x="667" y="60" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">CARA (FACE)</text>
+  <text x="667" y="74" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">Superficie delimitada por aristas</text>
+
+  <!-- Shaded cube showing faces -->
+  <!-- Left face (dark) -->
+  <polygon points="560,120 600,100 600,200 560,220" fill="#111111" stroke="#EA7600" stroke-width="1.5"/>
+  <!-- Right face (mid) -->
+  <polygon points="700,120 740,100 740,200 700,220" fill="#1A1000" stroke="#EA7600" stroke-width="1.5"/>
+  <!-- Top face (light) -->
+  <polygon points="560,120 700,120 740,100 600,100" fill="#262626" stroke="#EA7600" stroke-width="1.5"/>
+  <!-- Front face (visible) - highlighted -->
+  <polygon points="560,120 700,120 700,220 560,220" fill="#1E1E1E" stroke="#EA7600" stroke-width="2"/>
+  <!-- Face normal arrow -->
+  <line x1="630" y1="170" x2="630" y2="130" stroke="#4488EA" stroke-width="2"/>
+  <polygon points="630,130 624,142 636,142" fill="#4488EA"/>
+  <text x="638" y="136" font-family="'Segoe UI', sans-serif" font-size="8" fill="#4488EA">normal</text>
+
+  <!-- Face type badges -->
+  <rect x="548" y="236" width="36" height="18" rx="3" fill="#333300"/>
+  <text x="566" y="249" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#AAAA00">Tri</text>
+  <rect x="588" y="236" width="42" height="18" rx="3" fill="#003300"/>
+  <text x="609" y="249" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#00AA00">Quad ✓</text>
+  <rect x="634" y="236" width="44" height="18" rx="3" fill="#330000"/>
+  <text x="656" y="249" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#AA0000">N-gon ✗</text>
+
+  <rect x="574" y="258" width="186" height="20" rx="3" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="667" y="272" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" fill="#EA7600">mesh.polygons[i].vertices</text>
+
+  <text x="667" y="292" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#444444">
+    Atajo: 3 → Face Select
+  </text>
+</svg>

@@ -1,0 +1,125 @@
+<svg width="800" height="340" viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="340" fill="#111111"/>
+
+  <text x="400" y="26" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#EA7600">
+    TOPOLOGÍA: EDGE LOOPS, EDGE RINGS Y POLES
+  </text>
+
+  <line x1="400" y1="40" x2="400" y2="320" stroke="#2A2A2A" stroke-width="1"/>
+
+  <!-- ═══ LEFT: EDGE LOOP / RING ═══ -->
+  <text x="200" y="56" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#CCCCCC">Edge Loop vs Edge Ring</text>
+
+  <!-- Cylinder grid -->
+  <g transform="translate(200, 190)">
+    <!-- Vertical lines (meridians) -->
+    <line x1="-100" y1="-90" x2="-100" y2="90" stroke="#333333" stroke-width="1"/>
+    <line x1="-67"  y1="-90" x2="-67"  y2="90" stroke="#333333" stroke-width="1"/>
+    <line x1="-33"  y1="-90" x2="-33"  y2="90" stroke="#333333" stroke-width="1"/>
+    <line x1="0"    y1="-90" x2="0"    y2="90" stroke="#333333" stroke-width="1"/>
+    <line x1="33"   y1="-90" x2="33"   y2="90" stroke="#333333" stroke-width="1"/>
+    <line x1="67"   y1="-90" x2="67"   y2="90" stroke="#333333" stroke-width="1"/>
+    <line x1="100"  y1="-90" x2="100"  y2="90" stroke="#333333" stroke-width="1"/>
+
+    <!-- Horizontal lines (latitudes) -->
+    <line x1="-100" y1="-60" x2="100" y2="-60" stroke="#333333" stroke-width="1"/>
+    <line x1="-100" y1="-30" x2="100" y2="-30" stroke="#333333" stroke-width="1"/>
+    <line x1="-100" y1="0"   x2="100" y2="0"   stroke="#333333" stroke-width="1"/>
+    <line x1="-100" y1="30"  x2="100" y2="30"  stroke="#333333" stroke-width="1"/>
+    <line x1="-100" y1="60"  x2="100" y2="60"  stroke="#333333" stroke-width="1"/>
+
+    <!-- EDGE LOOP (horizontal) - orange -->
+    <line x1="-100" y1="0" x2="100" y2="0" stroke="#EA7600" stroke-width="3"/>
+    <!-- Arrow labels -->
+    <text x="-108" y="4" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">Loop →</text>
+    <text x="108" y="4" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">← Loop</text>
+
+    <!-- EDGE RING (vertical) - blue -->
+    <line x1="33" y1="-90" x2="33" y2="90" stroke="#4488EA" stroke-width="3"/>
+    <text x="37" y="-82" font-family="'Segoe UI', sans-serif" font-size="9" fill="#4488EA">Ring</text>
+    <text x="37" y="96" font-family="'Segoe UI', sans-serif" font-size="9" fill="#4488EA">Ring</text>
+
+    <!-- Border -->
+    <rect x="-100" y="-90" width="200" height="180" fill="none" stroke="#2E2E2E" stroke-width="1"/>
+  </g>
+
+  <!-- Legend -->
+  <rect x="30" y="292" width="12" height="4" fill="#EA7600"/>
+  <text x="48" y="300" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">Edge Loop — Alt+Click</text>
+  <rect x="30" y="308" width="12" height="4" fill="#4488EA"/>
+  <text x="48" y="316" font-family="'Segoe UI', sans-serif" font-size="9" fill="#4488EA">Edge Ring — Ctrl+Alt+Click</text>
+
+  <!-- ═══ RIGHT: POLES ═══ -->
+  <text x="600" y="56" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#CCCCCC">Poles (Polos)</text>
+
+  <!-- E-pole (3 edges) -->
+  <g transform="translate(500, 140)">
+    <circle cx="0" cy="0" r="6" fill="#EA7600"/>
+    <line x1="0" y1="0" x2="-40" y2="-40" stroke="#555555" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="40"  y2="-40" stroke="#555555" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0"   y2="50"  stroke="#555555" stroke-width="1.5"/>
+    <!-- Grid lines from this pole -->
+    <line x1="-40" y1="-40" x2="40"  y2="-40" stroke="#333333" stroke-width="1"/>
+    <line x1="-40" y1="-40" x2="-40" y2="50"  stroke="#333333" stroke-width="1"/>
+    <line x1="40"  y1="-40" x2="40"  y2="50"  stroke="#333333" stroke-width="1"/>
+
+    <text x="0" y="-52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">E-Pole (3 aristas)</text>
+    <text x="0" y="-40" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#666666">rompe el flow del loop</text>
+    <text x="-22" y="-20" font-family="'Segoe UI', sans-serif" font-size="16" fill="#333333">×</text>
+  </g>
+
+  <!-- Regular vertex (4 edges) -->
+  <g transform="translate(600, 140)">
+    <circle cx="0" cy="0" r="6" fill="#44AA44"/>
+    <line x1="0" y1="0" x2="-40" y2="-40" stroke="#555555" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="40"  y2="-40" stroke="#555555" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="-40" y2="40"  stroke="#555555" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="40"  y2="40"  stroke="#555555" stroke-width="1.5"/>
+    <text x="0" y="-52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#44AA44">Regular (4 aristas)</text>
+    <text x="0" y="-40" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#666666">flujo continuo ✓</text>
+  </g>
+
+  <!-- N-pole (5 edges) -->
+  <g transform="translate(700, 140)">
+    <circle cx="0" cy="0" r="6" fill="#4488EA"/>
+    <line x1="0" y1="0" x2="-40" y2="-40" stroke="#555555" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="40"  y2="-40" stroke="#555555" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="-40" y2="40"  stroke="#555555" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="40"  y2="40"  stroke="#555555" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0"   y2="-55" stroke="#555555" stroke-width="1.5"/>
+    <text x="0" y="-68" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#4488EA">N-Pole (5 aristas)</text>
+    <text x="0" y="-55" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#666666">transición, común</text>
+  </g>
+
+  <!-- Manifold / Non-manifold section -->
+  <line x1="420" y1="220" x2="800" y2="220" stroke="#2A2A2A" stroke-width="0.5"/>
+  <text x="610" y="240" text-anchor="middle"
+    font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#CCCCCC">
+    Manifold vs Non-Manifold
+  </text>
+
+  <!-- Manifold example -->
+  <g transform="translate(510, 280)">
+    <polygon points="0,-24 28,12 -28,12" fill="#003300" stroke="#44AA44" stroke-width="1.5"/>
+    <text x="0" y="28" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#44AA44">Manifold ✓</text>
+    <text x="0" y="40" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">cada arista = 2 caras</text>
+  </g>
+
+  <!-- Non-manifold example (dangling edge) -->
+  <g transform="translate(640, 280)">
+    <polygon points="0,-24 28,12 -28,12" fill="#330000" stroke="#AA4444" stroke-width="1.5"/>
+    <line x1="0" y1="-24" x2="0" y2="-50" stroke="#FF4444" stroke-width="2"/>
+    <circle cx="0" cy="-50" r="3" fill="#FF4444"/>
+    <text x="0" y="28" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#AA4444">Non-Manifold ✗</text>
+    <text x="0" y="40" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">arista suelta</text>
+  </g>
+
+  <!-- Detection tip -->
+  <rect x="680" y="258" width="108" height="40" rx="3" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="734" y="273" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#666666">Detectar:</text>
+  <text x="734" y="287" text-anchor="middle" font-family="'Courier New', monospace" font-size="7.5" fill="#EA7600">Select > All by Trait</text>
+  <text x="734" y="298" text-anchor="middle" font-family="'Courier New', monospace" font-size="7.5" fill="#EA7600">> Non Manifold</text>
+</svg>
