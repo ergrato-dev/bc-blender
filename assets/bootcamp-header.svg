@@ -1,0 +1,134 @@
+<svg width="800" height="200" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Dot grid for right section texture -->
+    <pattern id="dots" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.7" fill="#2A2A2A"/>
+    </pattern>
+  </defs>
+
+  <!-- ── BACKGROUND ── -->
+  <rect width="800" height="200" fill="#1A1A1A"/>
+  <rect x="508" width="292" height="200" fill="url(#dots)"/>
+
+  <!-- ── ACCENT BARS ── -->
+  <rect width="800" height="3" fill="#EA7600"/>
+  <rect y="197" width="800" height="3" fill="#EA7600"/>
+  <rect x="0" y="3" width="3" height="194" fill="#EA7600" opacity="0.35"/>
+
+  <!-- Section divider -->
+  <line x1="508" y1="14" x2="508" y2="186" stroke="#2E2E2E" stroke-width="1"/>
+
+  <!-- ── LEFT: TEXT ── -->
+
+  <!-- Label -->
+  <text x="46" y="62"
+    font-family="'Segoe UI', Inter, Roboto, Arial, sans-serif"
+    font-size="10" font-weight="700" letter-spacing="5"
+    fill="#EA7600">BOOTCAMP</text>
+
+  <!-- Title -->
+  <text x="43" y="120"
+    font-family="'Segoe UI', Inter, Roboto, Arial, sans-serif"
+    font-size="55" font-weight="800"
+    fill="#FFFFFF">Blender 5</text>
+
+  <!-- Subtitle -->
+  <text x="46" y="148"
+    font-family="'Segoe UI', Inter, Roboto, Arial, sans-serif"
+    font-size="14" font-weight="400" letter-spacing="2.5"
+    fill="#EA7600">Zero to Hero</text>
+
+  <!-- Python Dev Focus -->
+  <text x="46" y="168"
+    font-family="'Segoe UI', Inter, Roboto, Arial, sans-serif"
+    font-size="11" font-weight="600" letter-spacing="0.8"
+    fill="#555555">Python Dev Focus</text>
+
+  <!-- Stats -->
+  <text x="46" y="185"
+    font-family="'Segoe UI', Inter, Roboto, Arial, sans-serif"
+    font-size="10" fill="#3E3E3E">
+    36 semanas  ·  216 horas  ·  bpy API  ·  Blender 5
+  </text>
+
+  <!-- ── RIGHT: ISOMETRIC CUBE ── -->
+  <!--
+    Center (655, 102), edge = 52
+    e·cos30 = 45,  e·sin30 = 26
+
+    Top         (655, 50)
+    Upper-right (700, 76)
+    Lower-right (700, 128)
+    Bottom      (655, 154)
+    Lower-left  (610, 128)
+    Upper-left  (610, 76)
+    Center      (655, 102)
+  -->
+
+  <!-- Left face (shadow) -->
+  <polygon points="610,76 655,102 655,154 610,128"
+    fill="#0D0D0D" stroke="#EA7600" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Right face (warm dark) -->
+  <polygon points="700,76 700,128 655,154 655,102"
+    fill="#1F1000" stroke="#EA7600" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Top face (mid gray) -->
+  <polygon points="655,50 700,76 655,102 610,76"
+    fill="#292929" stroke="#EA7600" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Internal edges -->
+  <line x1="655" y1="50" x2="655" y2="102"
+    stroke="#EA7600" stroke-width="0.8" opacity="0.45"/>
+  <line x1="655" y1="102" x2="700" y2="76"
+    stroke="#EA7600" stroke-width="0.8" opacity="0.45"/>
+  <line x1="655" y1="102" x2="610" y2="76"
+    stroke="#EA7600" stroke-width="0.8" opacity="0.45"/>
+
+  <!-- Top vertex highlight -->
+  <circle cx="655" cy="50" r="2.5" fill="#EA7600" opacity="0.9"/>
+
+  <!-- ── DECORATIVE SMALL CUBES ── -->
+
+  <!-- Small cube — upper left of graphic section, edge=13 -->
+  <!-- e·cos30=11.3, e·sin30=6.5 → round to 11, 7 -->
+  <!-- center (555, 56) -->
+  <polygon points="555,43 566,50 555,57 544,50"
+    fill="#1A1A1A" stroke="#EA7600" stroke-width="0.9" stroke-linejoin="round" opacity="0.45"/>
+  <polygon points="566,50 566,63 555,70 555,57"
+    fill="#0D0D0D" stroke="#EA7600" stroke-width="0.9" stroke-linejoin="round" opacity="0.45"/>
+  <polygon points="544,50 555,57 555,70 544,63"
+    fill="#111111" stroke="#EA7600" stroke-width="0.9" stroke-linejoin="round" opacity="0.45"/>
+
+  <!-- Small cube — lower right, edge=13, center (750, 148) -->
+  <polygon points="750,135 761,142 750,149 739,142"
+    fill="#1A1A1A" stroke="#EA7600" stroke-width="0.9" stroke-linejoin="round" opacity="0.45"/>
+  <polygon points="761,142 761,155 750,162 750,149"
+    fill="#0D0D0D" stroke="#EA7600" stroke-width="0.9" stroke-linejoin="round" opacity="0.45"/>
+  <polygon points="739,142 750,149 750,162 739,155"
+    fill="#111111" stroke="#EA7600" stroke-width="0.9" stroke-linejoin="round" opacity="0.45"/>
+
+  <!-- ── API BADGES ── -->
+
+  <!-- bpy badge -->
+  <rect x="524" y="169" width="50" height="17" rx="3"
+    fill="#1E1E1E" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="549" y="181"
+    font-family="'Courier New', Consolas, monospace"
+    font-size="9.5" fill="#EA7600" text-anchor="middle">bpy</text>
+
+  <!-- bmesh badge -->
+  <rect x="580" y="169" width="60" height="17" rx="3"
+    fill="#1E1E1E" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="610" y="181"
+    font-family="'Courier New', Consolas, monospace"
+    font-size="9.5" fill="#666666" text-anchor="middle">bmesh</text>
+
+  <!-- mathutils badge -->
+  <rect x="646" y="169" width="80" height="17" rx="3"
+    fill="#1E1E1E" stroke="#2E2E2E" stroke-width="1"/>
+  <text x="686" y="181"
+    font-family="'Courier New', Consolas, monospace"
+    font-size="9.5" fill="#444444" text-anchor="middle">mathutils</text>
+
+</svg>
