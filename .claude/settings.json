@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(mkdir -p *)",
+      "Bash(touch *)",
+      "Bash(find . *)",
+      "Bash(ls *)",
+      "Bash(ls -la *)",
+      "Bash(cp -r *)",
+      "Bash(mv *)",
+      "Bash(python3 *)",
+      "Bash(blender --background *)",
+      "Bash(blender -b *)"
+    ]
+  }
+}
