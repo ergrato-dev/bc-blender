@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 232" width="800" height="232" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="232" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">El Relicario — Integración de Habilidades Fase 1</text>
+  <text x="490" y="18" fill="#999" font-size="11">cada componente activa skills de semanas anteriores</text>
+
+  <!-- ═══════ LEFT: SKILLS COLUMN ═══════ -->
+
+  <text x="28" y="48" fill="#777" font-size="9" font-weight="bold" letter-spacing="1">HABILIDADES</text>
+
+  <!-- W01 -->
+  <rect x="18" y="54" width="330" height="22" fill="#3A2200" rx="3" stroke="#EA7600" stroke-width="1"/>
+  <text x="26" y="69" fill="#EA7600" font-size="10" font-weight="bold">SEM 01</text>
+  <text x="68" y="69" fill="#CCCCCC" font-size="10">Interfaz · Viewport · Render Setup</text>
+
+  <!-- W02 -->
+  <rect x="18" y="80" width="330" height="22" fill="#1A2340" rx="3" stroke="#4772B3" stroke-width="1"/>
+  <text x="26" y="95" fill="#4772B3" font-size="10" font-weight="bold">SEM 02</text>
+  <text x="68" y="95" fill="#CCCCCC" font-size="10">Mesh · Topología · Edit Mode</text>
+
+  <!-- W03 -->
+  <rect x="18" y="106" width="330" height="22" fill="#1A2340" rx="3" stroke="#4772B3" stroke-width="1"/>
+  <text x="26" y="121" fill="#4772B3" font-size="10" font-weight="bold">SEM 03</text>
+  <text x="68" y="121" fill="#CCCCCC" font-size="10">Modificadores — Bevel · Subdivision · Array</text>
+
+  <!-- W04 -->
+  <rect x="18" y="132" width="330" height="22" fill="#1A2A1A" rx="3" stroke="#4A9A4A" stroke-width="1"/>
+  <text x="26" y="147" fill="#4A9A4A" font-size="10" font-weight="bold">SEM 04</text>
+  <text x="68" y="147" fill="#CCCCCC" font-size="10">UV · Materiales PBR · Shader Nodes</text>
+
+  <!-- W07 -->
+  <rect x="18" y="158" width="330" height="22" fill="#3A2200" rx="3" stroke="#EA7600" stroke-width="1"/>
+  <text x="26" y="173" fill="#EA7600" font-size="10" font-weight="bold">SEM 07</text>
+  <text x="68" y="173" fill="#CCCCCC" font-size="10">Sculpt · Retopología · Baking</text>
+
+  <!-- W05/W06 bonus note -->
+  <rect x="18" y="188" width="330" height="18" fill="#222" rx="3" stroke="#3A3A3A" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="26" y="201" fill="#555" font-size="9">SEM 05–06   Rigging · Animación   (bonus opcional, no evaluado)</text>
+
+  <!-- ═══════ CENTER DIVIDER ═══════ -->
+  <line x1="368" y1="36" x2="368" y2="216" stroke="#333" stroke-width="1"/>
+
+  <!-- ═══════ RIGHT: SCENE COMPONENTS ═══════ -->
+
+  <text x="384" y="48" fill="#777" font-size="9" font-weight="bold" letter-spacing="1">COMPONENTES DE LA ESCENA</text>
+
+  <!-- Helper: skill tag rects -->
+  <!-- Tag positions from right: tag1 x=752, tag2 x=716, tag3 x=680 (width=30, gap=4) -->
+
+  <!-- Ground -->
+  <rect x="380" y="54" width="402" height="22" fill="#252525" rx="3" stroke="#3A3A3A" stroke-width="1"/>
+  <text x="390" y="69" fill="#CCCCCC" font-size="10">Ground plane + material procedural</text>
+  <!-- Tags: W02, W04 -->
+  <rect x="716" y="57" width="30" height="16" fill="#1A2340" rx="2" stroke="#4772B3" stroke-width="1"/>
+  <text x="731" y="69" fill="#4772B3" font-size="8" font-weight="bold" text-anchor="middle">W02</text>
+  <rect x="752" y="57" width="30" height="16" fill="#1A2A1A" rx="2" stroke="#4A9A4A" stroke-width="1"/>
+  <text x="767" y="69" fill="#4A9A4A" font-size="8" font-weight="bold" text-anchor="middle">W04</text>
+
+  <!-- Plinth -->
+  <rect x="380" y="80" width="402" height="22" fill="#252525" rx="3" stroke="#3A3A3A" stroke-width="1"/>
+  <text x="390" y="95" fill="#CCCCCC" font-size="10">relicario_plinth — pedestal de piedra</text>
+  <!-- Tags: W02, W03, W04 -->
+  <rect x="680" y="83" width="30" height="16" fill="#1A2340" rx="2" stroke="#4772B3" stroke-width="1"/>
+  <text x="695" y="95" fill="#4772B3" font-size="8" font-weight="bold" text-anchor="middle">W02</text>
+  <rect x="716" y="83" width="30" height="16" fill="#1A2340" rx="2" stroke="#4772B3" stroke-width="1"/>
+  <text x="731" y="95" fill="#4772B3" font-size="8" font-weight="bold" text-anchor="middle">W03</text>
+  <rect x="752" y="83" width="30" height="16" fill="#1A2A1A" rx="2" stroke="#4A9A4A" stroke-width="1"/>
+  <text x="767" y="95" fill="#4A9A4A" font-size="8" font-weight="bold" text-anchor="middle">W04</text>
+
+  <!-- Hero fragment -->
+  <rect x="380" y="106" width="402" height="22" fill="#2E2200" rx="3" stroke="#EA7600" stroke-width="1"/>
+  <text x="390" y="121" fill="#EA7600" font-size="10" font-weight="bold">fragment — hero asset esculpido</text>
+  <!-- Tags: W04, W07 -->
+  <rect x="716" y="109" width="30" height="16" fill="#1A2A1A" rx="2" stroke="#4A9A4A" stroke-width="1"/>
+  <text x="731" y="121" fill="#4A9A4A" font-size="8" font-weight="bold" text-anchor="middle">W04</text>
+  <rect x="752" y="109" width="30" height="16" fill="#3A2200" rx="2" stroke="#EA7600" stroke-width="1"/>
+  <text x="767" y="121" fill="#EA7600" font-size="8" font-weight="bold" text-anchor="middle">W07</text>
+
+  <!-- Side rocks -->
+  <rect x="380" y="132" width="402" height="22" fill="#252525" rx="3" stroke="#3A3A3A" stroke-width="1"/>
+  <text x="390" y="147" fill="#CCCCCC" font-size="10">rock_side_L · rock_side_R — rocas de flanqueo</text>
+  <!-- Tags: W02, W04 -->
+  <rect x="716" y="135" width="30" height="16" fill="#1A2340" rx="2" stroke="#4772B3" stroke-width="1"/>
+  <text x="731" y="147" fill="#4772B3" font-size="8" font-weight="bold" text-anchor="middle">W02</text>
+  <rect x="752" y="135" width="30" height="16" fill="#1A2A1A" rx="2" stroke="#4A9A4A" stroke-width="1"/>
+  <text x="767" y="147" fill="#4A9A4A" font-size="8" font-weight="bold" text-anchor="middle">W04</text>
+
+  <!-- Lighting rig -->
+  <rect x="380" y="158" width="402" height="22" fill="#252525" rx="3" stroke="#3A3A3A" stroke-width="1"/>
+  <text x="390" y="173" fill="#CCCCCC" font-size="10">Lighting rig — Sun key + Area fill + Sky Texture</text>
+  <!-- Tag: W01 -->
+  <rect x="752" y="161" width="30" height="16" fill="#3A2200" rx="2" stroke="#EA7600" stroke-width="1"/>
+  <text x="767" y="173" fill="#EA7600" font-size="8" font-weight="bold" text-anchor="middle">W01</text>
+
+  <!-- Render -->
+  <rect x="380" y="184" width="402" height="22" fill="#252525" rx="3" stroke="#3A3A3A" stroke-width="1"/>
+  <text x="390" y="199" fill="#CCCCCC" font-size="10">Render final EEVEE 1920×1080</text>
+  <!-- Tag: W01 -->
+  <rect x="752" y="187" width="30" height="16" fill="#3A2200" rx="2" stroke="#EA7600" stroke-width="1"/>
+  <text x="767" y="199" fill="#EA7600" font-size="8" font-weight="bold" text-anchor="middle">W01</text>
+
+  <!-- Footer -->
+  <line x1="0" y1="216" x2="800" y2="216" stroke="#2A2A2A" stroke-width="1"/>
+  <rect x="18" y="220" width="10" height="8" fill="#3A2200" rx="1" stroke="#EA7600" stroke-width="0.8"/>
+  <text x="33" y="227" fill="#666" font-size="8">Semanas 01 + 07</text>
+  <rect x="110" y="220" width="10" height="8" fill="#1A2340" rx="1" stroke="#4772B3" stroke-width="0.8"/>
+  <text x="125" y="227" fill="#666" font-size="8">Semanas 02–03</text>
+  <rect x="202" y="220" width="10" height="8" fill="#1A2A1A" rx="1" stroke="#4A9A4A" stroke-width="0.8"/>
+  <text x="217" y="227" fill="#666" font-size="8">Semana 04</text>
+
+</svg>

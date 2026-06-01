@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 255" width="800" height="255" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="255" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">El Relicario — Layout de Escena</text>
+  <text x="210" y="18" fill="#999" font-size="11">  vista superior (plan)  ·  escala aproximada: 1 celda = 1 metro</text>
+
+  <!-- ═══════ LEFT: TOP-DOWN PLAN ═══════ -->
+
+  <!-- Ground plane: 4m × 4m → shown as 280 × 185 px -->
+  <!-- Ground (stone floor) -->
+  <rect x="40" y="38" width="280" height="185" fill="#252520" rx="4" stroke="#3A3A38" stroke-width="1.5"/>
+
+  <!-- 1m grid lines (280/4 = 70px per meter) -->
+  <!-- Vertical grid lines -->
+  <line x1="110" y1="38" x2="110" y2="223" stroke="#2E2E2A" stroke-width="0.8"/>
+  <line x1="180" y1="38" x2="180" y2="223" stroke="#2E2E2A" stroke-width="0.8"/>
+  <line x1="250" y1="38" x2="250" y2="223" stroke="#2E2E2A" stroke-width="0.8"/>
+  <!-- Horizontal grid lines (185/4 = 46.25px per meter) -->
+  <line x1="40" y1="84"  x2="320" y2="84"  stroke="#2E2E2A" stroke-width="0.8"/>
+  <line x1="40" y1="130" x2="320" y2="130" stroke="#2E2E2A" stroke-width="0.8"/>
+  <line x1="40" y1="176" x2="320" y2="176" stroke="#2E2E2A" stroke-width="0.8"/>
+
+  <!-- Scale labels -->
+  <text x="40"  y="233" fill="#444" font-size="8" text-anchor="middle">0</text>
+  <text x="110" y="233" fill="#444" font-size="8" text-anchor="middle">1m</text>
+  <text x="180" y="233" fill="#444" font-size="8" text-anchor="middle">2m</text>
+  <text x="250" y="233" fill="#444" font-size="8" text-anchor="middle">3m</text>
+  <text x="320" y="233" fill="#444" font-size="8" text-anchor="middle">4m</text>
+
+  <!-- ─── Plinth (pedestal): 0.5m × 0.5m at center → 35×23px -->
+  <!-- Center of ground: x=180, y=130 (2m,2m) -->
+  <rect x="162" y="119" width="36" height="23" fill="#5A5040" rx="2" stroke="#7A7060" stroke-width="1.5"/>
+  <text x="180" y="133" fill="#CCBBAA" font-size="7" text-anchor="middle" font-weight="bold">PLINTH</text>
+
+  <!-- ─── Hero fragment: on top of plinth (smaller, orange highlight) -->
+  <rect x="169" y="123" width="22" height="14" fill="#2E1C00" rx="1" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="180" y="132" fill="#EA7600" font-size="6" text-anchor="middle" font-weight="bold">FRAG</text>
+
+  <!-- ─── rock_side_L: ~0.2m circle, 0.9m left of center → x=117, y=132 -->
+  <circle cx="120" cy="133" r="10" fill="#3A3530" stroke="#5A5548" stroke-width="1.2"/>
+  <text x="120" y="137" fill="#777" font-size="6" text-anchor="middle">R.L</text>
+
+  <!-- ─── rock_side_R: 0.9m right of center → x=243, y=128 -->
+  <circle cx="240" cy="127" r="10" fill="#3A3530" stroke="#5A5548" stroke-width="1.2"/>
+  <text x="240" y="131" fill="#777" font-size="6" text-anchor="middle">R.R</text>
+
+  <!-- ─── Camera: lower-left area, pointing toward center -->
+  <!-- Camera body -->
+  <polygon points="72,196 88,192 88,205 72,208" fill="#1A2340" stroke="#4772B3" stroke-width="1.2"/>
+  <!-- Camera direction arrow toward center -->
+  <line x1="88" y1="199" x2="155" y2="160" stroke="#4772B3" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="152,156 160,163 153,165" fill="#4772B3"/>
+  <text x="72" y="218" fill="#4772B3" font-size="7" text-anchor="middle">CAM</text>
+
+  <!-- ─── Key Light (Sun): comes from upper-right-front diagonal -->
+  <!-- Arrow from outside top-right toward center -->
+  <line x1="310" y1="44" x2="210" y2="100" stroke="#FFF0A0" stroke-width="1.5"/>
+  <polygon points="207,96 215,98 211,105" fill="#FFF0A0"/>
+  <text x="318" y="43" fill="#FFF0A0" font-size="8">KEY</text>
+  <text x="318" y="52" fill="#888" font-size="7">(Sun)</text>
+
+  <!-- ─── Fill Light (Area): upper-left, softer, opposite key -->
+  <circle cx="65" cy="52" r="12" fill="none" stroke="#90B8FF" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="65" y1="64" x2="140" y2="100" stroke="#90B8FF" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="65" y="45" fill="#90B8FF" font-size="8" text-anchor="middle">FILL</text>
+  <text x="65" y="35" fill="#888" font-size="7" text-anchor="middle">(Area)</text>
+
+  <!-- Ground label -->
+  <text x="42" y="50" fill="#666" font-size="7">GROUND 4×4m</text>
+
+  <!-- ═══════ RIGHT: LEGEND ═══════ -->
+
+  <text x="352" y="48" fill="#777" font-size="9" font-weight="bold" letter-spacing="1">LEYENDA</text>
+
+  <!-- Legend items -->
+  <!-- Ground -->
+  <rect x="352" y="56" width="14" height="14" fill="#252520" rx="2" stroke="#3A3A38" stroke-width="1"/>
+  <text x="372" y="67" fill="#CCCCCC" font-size="10">Ground — Plane 4×4m</text>
+  <text x="372" y="79" fill="#555" font-size="9">Subdivision 2 + material PBR</text>
+
+  <!-- Plinth -->
+  <rect x="352" y="88" width="14" height="14" fill="#5A5040" rx="2" stroke="#7A7060" stroke-width="1"/>
+  <text x="372" y="99" fill="#CCCCCC" font-size="10">relicario_plinth — pedestal</text>
+  <text x="372" y="111" fill="#555" font-size="9">Cube 0.5×0.5×0.6m · Bevel + Subdivision</text>
+
+  <!-- Hero fragment -->
+  <rect x="352" y="120" width="14" height="14" fill="#2E1C00" rx="2" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="372" y="131" fill="#EA7600" font-size="10" font-weight="bold">fragment — hero asset</text>
+  <text x="372" y="143" fill="#555" font-size="9">Sculpt → retopo → UV → bake → material</text>
+
+  <!-- Rocks -->
+  <circle cx="359" cy="162" r="7" fill="#3A3530" stroke="#5A5548" stroke-width="1"/>
+  <text x="372" y="163" fill="#CCCCCC" font-size="10">rock_side_L / rock_side_R</text>
+  <text x="372" y="175" fill="#555" font-size="9">UV Sphere deformada · mat_stone</text>
+
+  <!-- Key light -->
+  <line x1="352" y1="194" x2="366" y2="184" stroke="#FFF0A0" stroke-width="1.5"/>
+  <polygon points="363,182 370,185 366,191" fill="#FFF0A0"/>
+  <text x="372" y="191" fill="#FFF0A0" font-size="10">light_key — Sun Lamp</text>
+  <text x="372" y="203" fill="#555" font-size="9">Energy 3.5 · rotación (-35°, 0°, 45°)</text>
+
+  <!-- Fill light -->
+  <circle cx="359" cy="218" r="7" fill="none" stroke="#90B8FF" stroke-width="1.2" stroke-dasharray="2,1"/>
+  <text x="372" y="215" fill="#90B8FF" font-size="10">light_fill — Area Light</text>
+  <text x="372" y="227" fill="#555" font-size="9">Energy 25 · tamaño 3m · frío (#D0E0FF)</text>
+
+  <!-- Camera -->
+  <polygon points="352,242 360,238 360,246" fill="#1A2340" stroke="#4772B3" stroke-width="1"/>
+  <text x="372" y="243" fill="#4772B3" font-size="10">camera — 50mm perspective</text>
+  <text x="372" y="255" fill="#555" font-size="9">Posición: (-2.5, -2.5, 1.8) → apunta al origen</text>
+
+</svg>
