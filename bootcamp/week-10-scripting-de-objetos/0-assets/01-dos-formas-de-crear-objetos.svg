@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 264" width="800" height="264" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="264" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">Crear Objetos desde Python — Dos Métodos</text>
+  <text x="350" y="18" fill="#999" font-size="11">  elige según el control que necesites y si importa el historial de undo</text>
+
+  <!-- ═══════ LEFT: MÉTODO A — bpy.ops ═══════ -->
+  <rect x="18" y="36" width="372" height="216" fill="#1A1A28" rx="4" stroke="#4772B3" stroke-width="1.5"/>
+  <!-- Title bar -->
+  <rect x="18" y="36" width="372" height="30" fill="#1E2840" rx="4"/>
+  <rect x="18" y="54" width="372" height="12" fill="#1E2840"/>
+  <text x="30" y="56" fill="#4772B3" font-size="12" font-weight="bold">Método A — bpy.ops</text>
+  <text x="30" y="74" fill="#6090C8" font-size="10">simple · 3 líneas · context-dependent</text>
+
+  <!-- Code block -->
+  <rect x="26" y="82" width="356" height="80" fill="#101520" rx="3"/>
+  <text x="36" y="97"  fill="#888" font-size="9" font-family="monospace"># crear el objeto</text>
+  <text x="36" y="111" fill="#4772B3" font-size="9" font-family="monospace">bpy.ops.mesh.primitive_cube_add(</text>
+  <text x="36" y="125" fill="#4772B3" font-size="9" font-family="monospace">    size=2.0, location=(0, 0, 0)</text>
+  <text x="36" y="139" fill="#4772B3" font-size="9" font-family="monospace">)</text>
+  <text x="36" y="153" fill="#4772B3" font-size="9" font-family="monospace">obj = bpy.context.active_object</text>
+
+  <!-- Pros -->
+  <text x="30" y="178" fill="#4A9A4A" font-size="10" font-weight="bold">Ventajas</text>
+  <text x="30" y="193" fill="#CCCCCC" font-size="10">· Sencillo, mínimo código</text>
+  <text x="30" y="207" fill="#CCCCCC" font-size="10">· Primitivas estándar completas</text>
+
+  <!-- Cons -->
+  <text x="210" y="178" fill="#BF4040" font-size="10" font-weight="bold">Limitaciones</text>
+  <text x="210" y="193" fill="#CCCCCC" font-size="10">· Depende del contexto de UI</text>
+  <text x="210" y="207" fill="#CCCCCC" font-size="10">· Pasa por el historial de undo</text>
+  <text x="210" y="221" fill="#CCCCCC" font-size="10">· Lento en bucles grandes</text>
+  <text x="210" y="235" fill="#CCCCCC" font-size="10">· Sin geometría personalizada</text>
+
+  <!-- Use case label -->
+  <rect x="26" y="242" width="356" height="4" fill="#1E2840" rx="2"/>
+
+  <!-- ═══════ RIGHT: MÉTODO B — API directa ═══════ -->
+  <rect x="410" y="36" width="372" height="216" fill="#1A2818" rx="4" stroke="#4A9A4A" stroke-width="1.5"/>
+  <rect x="410" y="36" width="372" height="30" fill="#1E2A1E" rx="4"/>
+  <rect x="410" y="54" width="372" height="12" fill="#1E2A1E"/>
+  <text x="422" y="56" fill="#4A9A4A" font-size="12" font-weight="bold">Método B — API directa</text>
+  <text x="422" y="74" fill="#6ABB6A" font-size="10">explícito · control total · sin contexto</text>
+
+  <!-- Code block -->
+  <rect x="418" y="82" width="356" height="96" fill="#101510" rx="3"/>
+  <text x="428" y="97"  fill="#888" font-size="9" font-family="monospace"># 1. crear malla vacía</text>
+  <text x="428" y="111" fill="#4A9A4A" font-size="9" font-family="monospace">mesh = bpy.data.meshes.new("Cube_mesh")</text>
+  <text x="428" y="125" fill="#888" font-size="9" font-family="monospace"># 2. crear objeto y vincularlo a la malla</text>
+  <text x="428" y="139" fill="#4A9A4A" font-size="9" font-family="monospace">obj  = bpy.data.objects.new("Cube", mesh)</text>
+  <text x="428" y="153" fill="#888" font-size="9" font-family="monospace"># 3. añadir a la escena</text>
+  <text x="428" y="167" fill="#4A9A4A" font-size="9" font-family="monospace">scene.collection.objects.link(obj)</text>
+  <text x="428" y="181" fill="#4A9A4A" font-size="9" font-family="monospace">mesh.from_pydata(verts, [], faces)</text>
+
+  <!-- Pros -->
+  <text x="422" y="196" fill="#4A9A4A" font-size="10" font-weight="bold">Ventajas</text>
+  <text x="422" y="211" fill="#CCCCCC" font-size="10">· Sin dependencia de contexto</text>
+  <text x="422" y="225" fill="#CCCCCC" font-size="10">· No registra en undo (rápido)</text>
+
+  <text x="600" y="196" fill="#4A9A4A" font-size="10" font-weight="bold">(cont.)</text>
+  <text x="600" y="211" fill="#CCCCCC" font-size="10">· Geometría personalizada</text>
+  <text x="600" y="225" fill="#CCCCCC" font-size="10">· Eficiente en bucles de 100+ obj</text>
+  <text x="600" y="239" fill="#CCCCCC" font-size="10">· Recomendado en pipelines</text>
+
+  <!-- Footer -->
+  <line x1="0" y1="254" x2="800" y2="254" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="20" y="263" fill="#555" font-size="9">Regla: usa Método A para prototipado rápido · usa Método B cuando escribas scripts de producción o crees más de 10 objetos en un bucle.</text>
+
+</svg>

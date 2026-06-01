@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 268" width="800" height="268" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="268" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">Colecciones — Jerarquía y Acceso Python</text>
+  <text x="284" y="18" fill="#999" font-size="11">  los objetos viven en colecciones; las colecciones se anidan en otras colecciones</text>
+
+  <!-- ═══════ TREE NODES ═══════
+       Nivel 0: scene.collection (root)
+       Nivel 1: "City" + Direct objects
+       Nivel 2: "Row_01", "Row_02"
+       Nivel 3: Buildings
+  ═══════════════════════════════ -->
+
+  <!-- ── Nivel 0: scene.collection ── -->
+  <!-- Box centrado en x=340 -->
+  <rect x="252" y="38" width="192" height="28" fill="#3A2200" rx="4" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="266" y="53"  fill="#EA7600"  font-size="10" font-weight="bold">scene.collection</text>
+  <text x="266" y="63"  fill="#CC8840"  font-size="8"  font-family="monospace">bpy.context.scene.collection</text>
+
+  <!-- Lines from scene.collection down to level 1 -->
+  <!-- To "Direct objects" at x=90 -->
+  <line x1="340" y1="66" x2="340" y2="82" stroke="#555" stroke-width="1"/>
+  <line x1="340" y1="82" x2="90"  y2="82" stroke="#555" stroke-width="1"/>
+  <line x1="90"  y1="82" x2="90"  y2="98" stroke="#555" stroke-width="1"/>
+  <!-- To "City" at x=540 -->
+  <line x1="340" y1="82" x2="540" y2="82" stroke="#EA7600" stroke-width="1.5"/>
+  <line x1="540" y1="82" x2="540" y2="98" stroke="#EA7600" stroke-width="1.5"/>
+
+  <!-- ── Nivel 1a: Direct objects ── -->
+  <rect x="24" y="98" width="132" height="28" fill="#252525" rx="4" stroke="#555" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="36" y="113" fill="#888" font-size="9">Camera, Light</text>
+  <text x="36" y="125" fill="#555" font-size="8">(objetos directos)</text>
+
+  <!-- ── Nivel 1b: "City" collection ── -->
+  <rect x="444" y="98" width="192" height="28" fill="#1E2840" rx="4" stroke="#4772B3" stroke-width="1.5"/>
+  <text x="458" y="113" fill="#4772B3" font-size="10" font-weight="bold">"City"  collection</text>
+  <text x="458" y="125" fill="#557799" font-size="8"  font-family="monospace">bpy.data.collections["City"]</text>
+
+  <!-- Lines from "City" to Row_01 and Row_02 -->
+  <line x1="540" y1="126" x2="540" y2="148" stroke="#4772B3" stroke-width="1.5"/>
+  <line x1="540" y1="148" x2="380" y2="148" stroke="#4772B3" stroke-width="1.5"/>
+  <line x1="380" y1="148" x2="380" y2="162" stroke="#4772B3" stroke-width="1.5"/>
+  <line x1="540" y1="148" x2="660" y2="148" stroke="#4772B3" stroke-width="1.5"/>
+  <line x1="660" y1="148" x2="660" y2="162" stroke="#4772B3" stroke-width="1.5"/>
+
+  <!-- ── Nivel 2a: "Row_01" ── -->
+  <rect x="310" y="162" width="140" height="26" fill="#182018" rx="4" stroke="#4A9A4A" stroke-width="1.2"/>
+  <text x="322" y="177" fill="#4A9A4A" font-size="9" font-weight="bold">"Row_01"</text>
+  <text x="322" y="186" fill="#4A7A4A" font-size="7" font-family="monospace">city_col.children["Row_01"]</text>
+
+  <!-- ── Nivel 2b: "Row_02" ── -->
+  <rect x="594" y="162" width="140" height="26" fill="#182018" rx="4" stroke="#4A9A4A" stroke-width="1.2"/>
+  <text x="606" y="177" fill="#4A9A4A" font-size="9" font-weight="bold">"Row_02"</text>
+  <text x="606" y="186" fill="#4A7A4A" font-size="7" font-family="monospace">city_col.children["Row_02"]</text>
+
+  <!-- Lines from Row_01 to buildings -->
+  <line x1="380" y1="188" x2="380" y2="204" stroke="#4A9A4A" stroke-width="1.2"/>
+  <line x1="380" y1="204" x2="316" y2="204" stroke="#4A9A4A" stroke-width="1.2"/>
+  <line x1="316" y1="204" x2="316" y2="218" stroke="#4A9A4A" stroke-width="1.2"/>
+  <line x1="380" y1="204" x2="444" y2="204" stroke="#4A9A4A" stroke-width="1.2"/>
+  <line x1="444" y1="204" x2="444" y2="218" stroke="#4A9A4A" stroke-width="1.2"/>
+
+  <!-- Lines from Row_02 to buildings -->
+  <line x1="664" y1="188" x2="664" y2="204" stroke="#4A9A4A" stroke-width="1.2"/>
+  <line x1="664" y1="204" x2="608" y2="204" stroke="#4A9A4A" stroke-width="1.2"/>
+  <line x1="608" y1="204" x2="608" y2="218" stroke="#4A9A4A" stroke-width="1.2"/>
+  <line x1="664" y1="204" x2="724" y2="204" stroke="#4A9A4A" stroke-width="1.2"/>
+  <line x1="724" y1="204" x2="724" y2="218" stroke="#4A9A4A" stroke-width="1.2"/>
+
+  <!-- ── Nivel 3: Building boxes ── -->
+  <!-- Under Row_01 -->
+  <rect x="272" y="218" width="88" height="22" fill="#202020" rx="3" stroke="#4A6A4A" stroke-width="1"/>
+  <text x="280" y="232" fill="#888" font-size="8" font-family="monospace">Building_R01_C01</text>
+
+  <rect x="400" y="218" width="88" height="22" fill="#202020" rx="3" stroke="#4A6A4A" stroke-width="1"/>
+  <text x="408" y="232" fill="#888" font-size="8" font-family="monospace">Building_R01_C02</text>
+
+  <!-- Under Row_02 -->
+  <rect x="564" y="218" width="88" height="22" fill="#202020" rx="3" stroke="#4A6A4A" stroke-width="1"/>
+  <text x="572" y="232" fill="#888" font-size="8" font-family="monospace">Building_R02_C01</text>
+
+  <rect x="680" y="218" width="88" height="22" fill="#202020" rx="3" stroke="#4A6A4A" stroke-width="1"/>
+  <text x="688" y="232" fill="#888" font-size="8" font-family="monospace">Building_R02_C02</text>
+
+  <!-- ── Python API Callouts ── -->
+  <line x1="0" y1="248" x2="800" y2="248" stroke="#2A2A2A" stroke-width="1"/>
+
+  <!-- Callout labels in footer -->
+  <text x="18" y="260" fill="#EA7600" font-size="8" font-family="monospace">scene.collection.children.link(city_col)</text>
+  <text x="220" y="260" fill="#4772B3" font-size="8" font-family="monospace">city_col.children.link(row_col)</text>
+  <text x="420" y="260" fill="#4A9A4A" font-size="8" font-family="monospace">row_col.objects.link(obj)</text>
+  <text x="580" y="260" fill="#888" font-size="8" font-family="monospace">obj.users_collection → [row_col]</text>
+
+</svg>
