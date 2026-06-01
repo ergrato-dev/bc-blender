@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" width="800" height="260" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="260" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">Baking — Normal Map</text>
+  <text x="152" y="18" fill="#999" font-size="11">  rayos desde low-poly hacia high-poly → detalle codificado en textura</text>
+
+  <!-- ═══════════ LEFT: CROSS-SECTION DIAGRAM ═══════════ -->
+
+  <!-- HIGH-POLY label -->
+  <text x="25" y="52" fill="#EA7600" font-size="11" font-weight="bold">HIGH-POLY</text>
+  <text x="25" y="64" fill="#666" font-size="9">superficie sculpted con detalle</text>
+
+  <!-- High-poly surface: detailed wavy profile -->
+  <!-- Extends from x=20 to x=460 at y≈95-100, with many bumps/variations -->
+  <path d="M 20,100 Q 35,78 50,85 Q 60,90 68,72 Q 76,58 88,68 Q 96,76 104,62 Q 112,50 124,60 Q 132,68 140,55 Q 148,44 158,56 Q 166,66 174,52 Q 182,40 194,50 Q 202,58 210,44 Q 218,32 228,44 Q 236,54 244,40 Q 252,28 262,40 Q 270,50 278,38 Q 286,28 296,38 Q 304,48 312,36 Q 320,26 330,36 Q 338,46 346,34 Q 354,24 364,36 Q 372,46 380,55 Q 388,62 396,70 Q 404,78 412,86 Q 424,95 440,100 Q 450,104 460,100"
+        stroke="#EA7600" stroke-width="2.5" fill="none"/>
+  <!-- Fill below high-poly surface -->
+  <path d="M 20,100 Q 35,78 50,85 Q 60,90 68,72 Q 76,58 88,68 Q 96,76 104,62 Q 112,50 124,60 Q 132,68 140,55 Q 148,44 158,56 Q 166,66 174,52 Q 182,40 194,50 Q 202,58 210,44 Q 218,32 228,44 Q 236,54 244,40 Q 252,28 262,40 Q 270,50 278,38 Q 286,28 296,38 Q 304,48 312,36 Q 320,26 330,36 Q 338,46 346,34 Q 354,24 364,36 Q 372,46 380,55 Q 388,62 396,70 Q 404,78 412,86 Q 424,95 440,100 Q 450,104 460,100 L 460,115 L 20,115 Z"
+        fill="#2A1A10" opacity="0.5"/>
+
+  <!-- LOW-POLY label -->
+  <text x="25" y="152" fill="#4772B3" font-size="11" font-weight="bold">LOW-POLY</text>
+  <text x="25" y="164" fill="#666" font-size="9">superficie retopologizada, simple</text>
+
+  <!-- Low-poly surface: smooth simple profile -->
+  <path d="M 20,185 Q 80,180 150,178 Q 240,176 330,177 Q 390,178 460,185"
+        stroke="#4772B3" stroke-width="3" fill="none"/>
+  <!-- Fill below low-poly surface -->
+  <path d="M 20,185 Q 80,180 150,178 Q 240,176 330,177 Q 390,178 460,185 L 460,215 L 20,215 Z"
+        fill="#1A2A3A" opacity="0.5"/>
+
+  <!-- UV SPACE indicator below low-poly -->
+  <text x="20" y="230" fill="#888" font-size="9">UV Space →</text>
+  <line x1="80" y1="226" x2="460" y2="226" stroke="#333" stroke-width="1"/>
+  <!-- UV marks -->
+  <line x1="80" y1="222" x2="80" y2="230" stroke="#555" stroke-width="1"/>
+  <line x1="180" y1="222" x2="180" y2="230" stroke="#555" stroke-width="1"/>
+  <line x1="280" y1="222" x2="280" y2="230" stroke="#555" stroke-width="1"/>
+  <line x1="380" y1="222" x2="380" y2="230" stroke="#555" stroke-width="1"/>
+  <line x1="460" y1="222" x2="460" y2="230" stroke="#555" stroke-width="1"/>
+  <text x="80"  y="242" fill="#555" font-size="9" text-anchor="middle">0</text>
+  <text x="280" y="242" fill="#555" font-size="9" text-anchor="middle">0.5</text>
+  <text x="460" y="242" fill="#555" font-size="9" text-anchor="middle">1</text>
+
+  <!-- BAKE RAYS: vertical lines from low-poly up to high-poly with arrows -->
+  <!-- Ray at x=88 -->
+  <line x1="88" y1="178" x2="88" y2="112" stroke="#FFD060" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="85,114 91,114 88,107" fill="#FFD060" opacity="0.8"/>
+  <circle cx="88" cy="68" r="3" fill="#FFD060" opacity="0.9"/>
+
+  <!-- Ray at x=160 -->
+  <line x1="160" y1="178" x2="160" y2="112" stroke="#FFD060" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="157,114 163,114 160,107" fill="#FFD060" opacity="0.8"/>
+  <circle cx="160" cy="55" r="3" fill="#FFD060" opacity="0.9"/>
+
+  <!-- Ray at x=230 -->
+  <line x1="230" y1="177" x2="230" y2="112" stroke="#FFD060" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="227,114 233,114 230,107" fill="#FFD060" opacity="0.8"/>
+  <circle cx="228" cy="44" r="3" fill="#FFD060" opacity="0.9"/>
+
+  <!-- Ray at x=295 -->
+  <line x1="295" y1="177" x2="295" y2="112" stroke="#FFD060" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="292,114 298,114 295,107" fill="#FFD060" opacity="0.8"/>
+  <circle cx="296" cy="38" r="3" fill="#FFD060" opacity="0.9"/>
+
+  <!-- Ray at x=365 -->
+  <line x1="365" y1="178" x2="365" y2="112" stroke="#FFD060" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="362,114 368,114 365,107" fill="#FFD060" opacity="0.8"/>
+  <circle cx="364" cy="36" r="3" fill="#FFD060" opacity="0.9"/>
+
+  <!-- Ray at x=415 -->
+  <line x1="415" y1="181" x2="415" y2="112" stroke="#FFD060" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="412,114 418,114 415,107" fill="#FFD060" opacity="0.8"/>
+  <circle cx="412" cy="86" r="3" fill="#FFD060" opacity="0.9"/>
+
+  <!-- Ray label -->
+  <text x="245" y="148" fill="#FFD060" font-size="10" text-anchor="middle">rayos de bake</text>
+
+  <!-- Extrusion distance indicator -->
+  <line x1="480" y1="100" x2="480" y2="185" stroke="#666" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="474" y1="100" x2="486" y2="100" stroke="#666" stroke-width="1"/>
+  <line x1="474" y1="185" x2="486" y2="185" stroke="#666" stroke-width="1"/>
+  <text x="490" y="148" fill="#666" font-size="10">Extrusion</text>
+  <text x="490" y="162" fill="#555" font-size="9">(max dist.)</text>
+
+  <!-- ═══════════ RIGHT: RESULT ═══════════ -->
+
+  <!-- Arrow to result -->
+  <text x="530" y="128" fill="#EA7600" font-size="24" text-anchor="middle">→</text>
+  <text x="530" y="148" fill="#888" font-size="9" text-anchor="middle">resultado</text>
+
+  <!-- Normal Map texture preview -->
+  <rect x="560" y="50" width="210" height="150" fill="#4060A0" rx="4" stroke="#6080C0" stroke-width="1.5"/>
+
+  <!-- Normal map color pattern (simplified: blue/purple with variation) -->
+  <!-- Base blue/purple color with RGB variation patches -->
+  <rect x="562" y="52" width="206" height="146" fill="#5068B0" rx="3"/>
+
+  <!-- Simulate normal map variation with colored patches -->
+  <ellipse cx="615" cy="95" rx="30" ry="25" fill="#7890D0" opacity="0.6"/>
+  <ellipse cx="680" cy="80" rx="20" ry="18" fill="#8898D8" opacity="0.5"/>
+  <ellipse cx="730" cy="120" rx="25" ry="20" fill="#6070B8" opacity="0.7"/>
+  <ellipse cx="640" cy="155" rx="35" ry="20" fill="#7888C8" opacity="0.5"/>
+  <ellipse cx="700" cy="158" rx="20" ry="15" fill="#5060A8" opacity="0.4"/>
+
+  <!-- Crack simulation (darker areas) -->
+  <path d="M 590,70 Q 610,100 620,130 Q 615,160 600,185" stroke="#2A3A70" stroke-width="3" fill="none" opacity="0.7"/>
+  <path d="M 680,65 Q 700,90 710,125 Q 705,150 720,180" stroke="#2A3A70" stroke-width="2" fill="none" opacity="0.6"/>
+
+  <!-- RGB channel labels inside -->
+  <rect x="565" y="55" width="12" height="8" fill="#C04040" rx="1" opacity="0.8"/>
+  <text x="571" y="62" fill="white" font-size="6" text-anchor="middle">R</text>
+  <rect x="580" y="55" width="12" height="8" fill="#40A040" rx="1" opacity="0.8"/>
+  <text x="586" y="62" fill="white" font-size="6" text-anchor="middle">G</text>
+  <rect x="595" y="55" width="12" height="8" fill="#4040C0" rx="1" opacity="0.8"/>
+  <text x="601" y="62" fill="white" font-size="6" text-anchor="middle">B</text>
+
+  <!-- Normal map label -->
+  <text x="665" y="215" fill="#CCCCCC" font-size="12" text-anchor="middle" font-weight="bold">Normal Map</text>
+  <text x="665" y="230" fill="#888" font-size="10" text-anchor="middle">1024 × 1024 px  ·  Tangent Space</text>
+  <text x="665" y="243" fill="#777" font-size="9" text-anchor="middle">Color Space: Non-Color obligatorio</text>
+
+  <!-- Channel legend -->
+  <rect x="562" y="210" width="10" height="10" fill="#C04040" rx="1"/>
+  <text x="578" y="219" fill="#888" font-size="9">R = X</text>
+  <rect x="610" y="210" width="10" height="10" fill="#40A040" rx="1"/>
+  <text x="626" y="219" fill="#888" font-size="9">G = Y</text>
+  <rect x="658" y="210" width="10" height="10" fill="#4040C0" rx="1"/>
+  <text x="674" y="219" fill="#888" font-size="9">B = Z</text>
+
+</svg>

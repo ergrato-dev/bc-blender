@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="280" fill="#1A1A1A"/>
+
+  <!-- Panel header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">Graph Editor — FCurves</text>
+  <text x="158" y="18" fill="#999" font-size="11">— comparativa de modos de interpolación</text>
+
+  <!-- Graph area background -->
+  <!-- x: 70 (y-axis label) to 720 (frame 30)  = 650px for 30 frames = 21.67 px/frame -->
+  <!-- y: 35 (top) to 225 (bottom = value 0)   = 190px for 6 units = 31.67 px/unit -->
+  <!-- frame_x(f) = 70 + f * 21.67 -->
+  <!-- val_y(v)   = 225 - v * 31.67 -->
+  <!-- Key frame positions: f=0:70  f=6:200  f=12:330  f=18:460  f=24:590  f=30:720 -->
+  <!-- Key value positions: v=0:225  v=1:193  v=2:162  v=3:130  v=4:98  v=5:67 -->
+
+  <rect x="70" y="35" width="650" height="190" fill="#1E1E1E"/>
+
+  <!-- Horizontal grid lines -->
+  <line x1="70" y1="225" x2="720" y2="225" stroke="#333" stroke-width="1"/>
+  <line x1="70" y1="193" x2="720" y2="193" stroke="#2A2A2A" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="70" y1="162" x2="720" y2="162" stroke="#2A2A2A" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="70" y1="130" x2="720" y2="130" stroke="#2A2A2A" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="70" y1="98"  x2="720" y2="98"  stroke="#2A2A2A" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="70" y1="67"  x2="720" y2="67"  stroke="#2A2A2A" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Vertical grid lines at f=6,12,18,24 -->
+  <line x1="70"  y1="35" x2="70"  y2="225" stroke="#333" stroke-width="1"/>
+  <line x1="200" y1="35" x2="200" y2="225" stroke="#2A2A2A" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="330" y1="35" x2="330" y2="225" stroke="#2A2A2A" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="460" y1="35" x2="460" y2="225" stroke="#2A2A2A" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="590" y1="35" x2="590" y2="225" stroke="#444" stroke-width="1"/>
+  <line x1="720" y1="35" x2="720" y2="225" stroke="#333" stroke-width="1"/>
+
+  <!-- Y axis labels (values) -->
+  <text x="62" y="229" fill="#777" font-size="10" text-anchor="end">0</text>
+  <text x="62" y="197" fill="#777" font-size="10" text-anchor="end">1</text>
+  <text x="62" y="166" fill="#777" font-size="10" text-anchor="end">2</text>
+  <text x="62" y="134" fill="#777" font-size="10" text-anchor="end">3</text>
+  <text x="62" y="102" fill="#777" font-size="10" text-anchor="end">4</text>
+  <text x="62" y="71"  fill="#777" font-size="10" text-anchor="end">5</text>
+
+  <!-- X axis labels (frames) -->
+  <text x="70"  y="240" fill="#777" font-size="10" text-anchor="middle">0</text>
+  <text x="200" y="240" fill="#777" font-size="10" text-anchor="middle">6</text>
+  <text x="330" y="240" fill="#777" font-size="10" text-anchor="middle">12</text>
+  <text x="460" y="240" fill="#777" font-size="10" text-anchor="middle">18</text>
+  <text x="590" y="240" fill="#777" font-size="10" text-anchor="middle">24</text>
+  <text x="720" y="240" fill="#777" font-size="10" text-anchor="middle">30</text>
+
+  <!-- Axis labels -->
+  <text x="395" y="256" fill="#888" font-size="11" text-anchor="middle">Frame →</text>
+  <text x="20" y="130" fill="#888" font-size="11" text-anchor="middle" transform="rotate(-90,20,130)">Valor →</text>
+
+  <!-- Keyframe dots (at f=0,v=0 and f=24,v=5) for all curves -->
+  <!-- f=0,v=0 → (70, 225) -->
+  <!-- f=24,v=5 → (590, 67) -->
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- CONSTANT curve (gray, staircase) — draw first (behind) -->
+  <!-- v=0 until f=24, then jump to v=5 -->
+  <!-- M 70,225 L 590,225 L 590,67 L 720,67 -->
+  <path d="M 70,225 L 590,225 L 590,67 L 720,67"
+        stroke="#666" stroke-width="2" fill="none" stroke-dasharray="8,4"/>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- LINEAR curve (blue, straight line) -->
+  <!-- M 70,225 L 590,67 L 720,67 -->
+  <path d="M 70,225 L 590,67 L 720,67"
+        stroke="#4772B3" stroke-width="2.5" fill="none"/>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- BÉZIER curve (orange, S-curve ease in/out) -->
+  <!-- From (70,225) to (590,67) with control points for ease in/out -->
+  <!-- CP1: (70+260, 225) = (330, 225) — flat exit -->
+  <!-- CP2: (590-260, 67) = (330, 67)  — flat entry -->
+  <!-- After f=24: flat at v=5 to f=30 -->
+  <path d="M 70,225 C 330,225 330,67 590,67 L 720,67"
+        stroke="#EA7600" stroke-width="3" fill="none"/>
+
+  <!-- Bézier handles (subtle, showing the control structure) -->
+  <line x1="70" y1="225" x2="210" y2="225" stroke="#EA7600" stroke-width="1" stroke-dasharray="2,3" opacity="0.5"/>
+  <line x1="590" y1="67" x2="450" y2="67" stroke="#EA7600" stroke-width="1" stroke-dasharray="2,3" opacity="0.5"/>
+  <circle cx="210" cy="225" r="3" fill="#EA7600" opacity="0.6"/>
+  <circle cx="450" cy="67" r="3" fill="#EA7600" opacity="0.6"/>
+
+  <!-- Keyframe dots (all curves share same start/end keyframes) -->
+  <!-- Start: f=0, v=0 → (70,225) -->
+  <circle cx="70" cy="225" r="5" fill="#FFBE00" stroke="#1A1A1A" stroke-width="1.5"/>
+  <!-- End: f=24, v=5 → (590,67) -->
+  <circle cx="590" cy="67" r="5" fill="#FFBE00" stroke="#1A1A1A" stroke-width="1.5"/>
+
+  <!-- Keyframe vertical markers -->
+  <line x1="70"  y1="35" x2="70"  y2="225" stroke="#FFBE00" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+  <line x1="590" y1="35" x2="590" y2="225" stroke="#FFBE00" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+  <text x="70"  y="48" fill="#FFBE00" font-size="10" text-anchor="middle" opacity="0.8">K</text>
+  <text x="590" y="48" fill="#FFBE00" font-size="10" text-anchor="middle" opacity="0.8">K</text>
+
+  <!-- Annotations on curves -->
+  <!-- Bézier label -->
+  <text x="220" y="200" fill="#EA7600" font-size="11" font-weight="bold">Bézier</text>
+  <text x="220" y="214" fill="#EA7600" font-size="10">(ease in/out)</text>
+
+  <!-- Linear label -->
+  <text x="350" y="152" fill="#4772B3" font-size="11" font-weight="bold">Linear</text>
+  <text x="350" y="166" fill="#4772B3" font-size="10">(velocidad constante)</text>
+
+  <!-- Constant label -->
+  <text x="400" y="215" fill="#888" font-size="11" font-weight="bold">Constant</text>
+  <text x="400" y="229" fill="#888" font-size="10">(salto instantáneo)</text>
+
+  <!-- LEGEND -->
+  <line x1="0" y1="264" x2="800" y2="264" stroke="#333" stroke-width="1"/>
+
+  <!-- Bézier -->
+  <line x1="25" y1="272" x2="65" y2="272" stroke="#EA7600" stroke-width="3"/>
+  <text x="72" y="276" fill="#CCCCCC" font-size="11">Bézier — movimiento orgánico, ease in/out</text>
+
+  <!-- Linear -->
+  <line x1="350" y1="272" x2="390" y2="272" stroke="#4772B3" stroke-width="2.5"/>
+  <text x="397" y="276" fill="#CCCCCC" font-size="11">Linear — velocidad constante</text>
+
+  <!-- Constant -->
+  <line x1="580" y1="272" x2="598" y2="272" stroke="#666" stroke-width="2" stroke-dasharray="6,3"/>
+  <line x1="598" y1="267" x2="598" y2="272" stroke="#666" stroke-width="2"/>
+  <line x1="598" y1="267" x2="620" y2="267" stroke="#666" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="627" y="276" fill="#CCCCCC" font-size="11">Constant — salto</text>
+
+</svg>

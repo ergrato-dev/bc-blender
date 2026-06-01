@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="290" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">Sculpt Mode — Brushes Fundamentales</text>
+  <text x="320" y="18" fill="#999" font-size="11">radio: F  ·  fuerza: Shift+F  ·  invertir: Ctrl  ·  suavizar: Shift</text>
+
+  <!-- ═══════════════ ROW 1 ═══════════════ -->
+
+  <!-- Card 1: Clay Strips (x=18, y=36) -->
+  <rect x="18" y="36" width="245" height="108" fill="#2E2E2E" rx="4" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="28" y="56" fill="#EA7600" font-size="12" font-weight="bold">Clay Strips</text>
+  <text x="28" y="72" fill="#CCCCCC" font-size="10">Añade/quita material</text>
+  <text x="28" y="86" fill="#CCCCCC" font-size="10">en bandas. El más</text>
+  <text x="28" y="100" fill="#CCCCCC" font-size="10">usado para construir</text>
+  <text x="28" y="114" fill="#CCCCCC" font-size="10">volumen desde cero.</text>
+  <text x="28" y="134" fill="#777" font-size="10">Ctrl → quita material</text>
+  <!-- Icon: surface with clay bands being added -->
+  <!-- Base surface -->
+  <path d="M 155,110 Q 170,108 185,110 Q 200,112 215,110 Q 230,108 245,110 Q 255,112 262,110" stroke="#4A4A4A" stroke-width="1.5" fill="none"/>
+  <!-- Clay strips (added material bumps) -->
+  <path d="M 162,110 Q 168,92 174,90 Q 180,92 186,90 Q 192,88 198,87 Q 204,86 210,88 Q 216,90 222,89 Q 228,88 234,90 Q 240,92 246,90 Q 250,91 258,110" stroke="#EA7600" stroke-width="2" fill="#3A2A10"/>
+  <!-- Band lines on clay -->
+  <line x1="174" y1="109" x2="174" y2="90" stroke="#EA7600" stroke-width="1" stroke-dasharray="2,2" opacity="0.6"/>
+  <line x1="198" y1="109" x2="198" y2="87" stroke="#EA7600" stroke-width="1" stroke-dasharray="2,2" opacity="0.6"/>
+  <line x1="222" y1="109" x2="222" y2="89" stroke="#EA7600" stroke-width="1" stroke-dasharray="2,2" opacity="0.6"/>
+  <line x1="246" y1="109" x2="246" y2="90" stroke="#EA7600" stroke-width="1" stroke-dasharray="2,2" opacity="0.6"/>
+  <!-- Arrow indicating brush direction -->
+  <line x1="210" y1="78" x2="210" y2="86" stroke="#CCCCCC" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <polygon points="207,80 213,80 210,87" fill="#CCCCCC" opacity="0.8"/>
+
+  <!-- Card 2: Smooth (x=277, y=36) -->
+  <rect x="277" y="36" width="245" height="108" fill="#2E2E2E" rx="4" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="287" y="56" fill="#EA7600" font-size="12" font-weight="bold">Smooth</text>
+  <text x="287" y="72" fill="#CCCCCC" font-size="10">Promedia posiciones</text>
+  <text x="287" y="86" fill="#CCCCCC" font-size="10">de vértices vecinos.</text>
+  <text x="287" y="100" fill="#CCCCCC" font-size="10">Suaviza sin borrar</text>
+  <text x="287" y="114" fill="#CCCCCC" font-size="10">el volumen base.</text>
+  <text x="287" y="134" fill="#777" font-size="10">Shift activa en cualquier brush</text>
+  <!-- Icon: jagged → smooth with arrow -->
+  <!-- Jagged "before" line -->
+  <path d="M 315,105 L 322,88 L 329,102 L 336,84 L 343,99 L 350,82" stroke="#666" stroke-width="1.5" fill="none"/>
+  <!-- Arrow -->
+  <text x="357" y="99" fill="#4772B3" font-size="14">→</text>
+  <!-- Smooth "after" line -->
+  <path d="M 370,105 Q 385,86 400,90 Q 415,94 420,86" stroke="#4772B3" stroke-width="2.5" fill="none"/>
+
+  <!-- Card 3: Grab (x=536, y=36) -->
+  <rect x="536" y="36" width="245" height="108" fill="#2E2E2E" rx="4" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="546" y="56" fill="#EA7600" font-size="12" font-weight="bold">Grab</text>
+  <text x="546" y="72" fill="#CCCCCC" font-size="10">Desplaza un grupo</text>
+  <text x="546" y="86" fill="#CCCCCC" font-size="10">de vértices. No añade</text>
+  <text x="546" y="100" fill="#CCCCCC" font-size="10">ni quita volumen —</text>
+  <text x="546" y="114" fill="#CCCCCC" font-size="10">mueve la superficie.</text>
+  <text x="546" y="134" fill="#777" font-size="10">Radio grande = movimiento suave</text>
+  <!-- Icon: base surface with grab deformation outward -->
+  <!-- Base flat surface -->
+  <path d="M 635,115 Q 650,114 665,115 Q 680,116 695,115 Q 710,114 725,115" stroke="#4A4A4A" stroke-width="1.5" fill="none"/>
+  <!-- Grab deformation (bump pulled outward/upward) -->
+  <path d="M 650,115 Q 655,100 665,88 Q 675,78 680,88 Q 685,100 690,115" stroke="#5ABF5A" stroke-width="2" fill="none"/>
+  <!-- Grab arrow -->
+  <line x1="680" y1="88" x2="680" y2="70" stroke="#5ABF5A" stroke-width="1.5"/>
+  <polygon points="676,73 684,73 680,66" fill="#5ABF5A"/>
+  <!-- Radius circle (semi-transparent) -->
+  <circle cx="670" cy="105" r="22" fill="none" stroke="#5ABF5A" stroke-width="1" stroke-dasharray="3,3" opacity="0.5"/>
+
+  <!-- ═══════════════ ROW 2 ═══════════════ -->
+
+  <!-- Card 4: Crease (x=18, y=156) -->
+  <rect x="18" y="156" width="245" height="108" fill="#2E2E2E" rx="4" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="28" y="176" fill="#EA7600" font-size="12" font-weight="bold">Crease</text>
+  <text x="28" y="192" fill="#CCCCCC" font-size="10">Crea surcos profundos</text>
+  <text x="28" y="206" fill="#CCCCCC" font-size="10">y aristas afiladas.</text>
+  <text x="28" y="220" fill="#CCCCCC" font-size="10">Ideal para grietas</text>
+  <text x="28" y="234" fill="#CCCCCC" font-size="10">anchas y pliegues.</text>
+  <text x="28" y="254" fill="#777" font-size="10">Ctrl → cresta (relieve invertido)</text>
+  <!-- Icon: V-groove cross section -->
+  <!-- Surface with deep V-groove -->
+  <path d="M 155,210 L 185,210 L 210,240 L 235,210 L 262,210" stroke="#EA7600" stroke-width="2.5" fill="none"/>
+  <!-- Surface fill -->
+  <path d="M 155,210 L 185,210 L 210,240 L 235,210 L 262,210 L 262,255 L 155,255 Z" fill="#2A1A1A" opacity="0.6"/>
+  <!-- Depth indicator -->
+  <line x1="210" y1="210" x2="210" y2="240" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="215" y="232" fill="#777" font-size="9">profundo</text>
+
+  <!-- Card 5: Flatten (x=277, y=156) -->
+  <rect x="277" y="156" width="245" height="108" fill="#2E2E2E" rx="4" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="287" y="176" fill="#EA7600" font-size="12" font-weight="bold">Flatten</text>
+  <text x="287" y="192" fill="#CCCCCC" font-size="10">Aplana la superficie</text>
+  <text x="287" y="206" fill="#CCCCCC" font-size="10">hacia un plano</text>
+  <text x="287" y="220" fill="#CCCCCC" font-size="10">implícito calculado</text>
+  <text x="287" y="234" fill="#CCCCCC" font-size="10">de los vecinos.</text>
+  <text x="287" y="254" fill="#777" font-size="10">Ctrl → Contrast (amplifica)</text>
+  <!-- Icon: wavy → flat with arrow -->
+  <!-- Wavy "before" -->
+  <path d="M 315,220 Q 322,205 329,215 Q 336,225 343,212 Q 350,200 357,210" stroke="#666" stroke-width="1.5" fill="none"/>
+  <!-- Arrow -->
+  <text x="363" y="216" fill="#4772B3" font-size="14">→</text>
+  <!-- Flat "after" -->
+  <line x1="376" y1="212" x2="420" y2="212" stroke="#4772B3" stroke-width="2.5"/>
+  <!-- Flatten plane indicator -->
+  <line x1="376" y1="220" x2="420" y2="220" stroke="#4772B3" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+
+  <!-- Card 6: Draw Sharp (x=536, y=156) -->
+  <rect x="536" y="156" width="245" height="108" fill="#2E2E2E" rx="4" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="546" y="176" fill="#EA7600" font-size="12" font-weight="bold">Draw Sharp</text>
+  <text x="546" y="192" fill="#CCCCCC" font-size="10">Grietas y líneas</text>
+  <text x="546" y="206" fill="#CCCCCC" font-size="10">finas con bordes</text>
+  <text x="546" y="220" fill="#CCCCCC" font-size="10">afilados. Más preciso</text>
+  <text x="546" y="234" fill="#CCCCCC" font-size="10">que Crease.</text>
+  <text x="546" y="254" fill="#777" font-size="10">Ctrl → línea en relieve</text>
+  <!-- Icon: narrow sharp V (compare with Crease) -->
+  <!-- Surface with sharp narrow groove -->
+  <path d="M 635,210 L 660,210 L 670,240 L 680,210 L 710,210" stroke="#EA7600" stroke-width="2.5" fill="none"/>
+  <path d="M 635,210 L 660,210 L 670,240 L 680,210 L 710,210 L 710,255 L 635,255 Z" fill="#2A1A1A" opacity="0.6"/>
+  <!-- "narrow" label -->
+  <line x1="655" y1="218" x2="685" y2="218" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="640" y="229" fill="#777" font-size="9">estrecho</text>
+
+  <!-- Footer legend -->
+  <line x1="0" y1="272" x2="800" y2="272" stroke="#333" stroke-width="1"/>
+  <text x="20" y="285" fill="#888" font-size="10">Todos los brushes: radio</text>
+  <text x="133" y="285" fill="#EA7600" font-size="10" font-weight="bold">F</text>
+  <text x="143" y="285" fill="#888" font-size="10">· fuerza</text>
+  <text x="190" y="285" fill="#EA7600" font-size="10" font-weight="bold">Shift+F</text>
+  <text x="235" y="285" fill="#888" font-size="10">· suavizar temporal</text>
+  <text x="344" y="285" fill="#EA7600" font-size="10" font-weight="bold">Shift</text>
+  <text x="374" y="285" fill="#888" font-size="10">· invertir</text>
+  <text x="422" y="285" fill="#EA7600" font-size="10" font-weight="bold">Ctrl</text>
+  <text x="445" y="285" fill="#888" font-size="10">· Mask brush</text>
+  <text x="516" y="285" fill="#EA7600" font-size="10" font-weight="bold">M</text>
+  <text x="526" y="285" fill="#888" font-size="10">· simetría X en header del Sculpt Mode</text>
+
+</svg>
