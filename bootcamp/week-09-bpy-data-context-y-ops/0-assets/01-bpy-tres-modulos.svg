@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 248" width="800" height="248" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="248" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">bpy — Los Tres Módulos Fundamentales</text>
+  <text x="330" y="18" fill="#999" font-size="11">  cada uno responde a una pregunta diferente sobre Blender</text>
+
+  <!-- ═══════ CARD 1: bpy.data ═══════ (x=18) -->
+  <rect x="18" y="36" width="242" height="196" fill="#2A1800" rx="4" stroke="#EA7600" stroke-width="1.5"/>
+  <!-- Card title bar -->
+  <rect x="18" y="36" width="242" height="32" fill="#3A2200" rx="4"/>
+  <rect x="18" y="56" width="242" height="12" fill="#3A2200"/>
+  <text x="30" y="57" fill="#EA7600" font-size="14" font-weight="bold">bpy.data</text>
+  <text x="30" y="76" fill="#CC8840" font-size="10">¿Qué datos existen?</text>
+
+  <!-- Description -->
+  <text x="30" y="96"  fill="#CCCCCC" font-size="10">Base de datos global de todos</text>
+  <text x="30" y="110" fill="#CCCCCC" font-size="10">los ID blocks del archivo .blend.</text>
+  <text x="30" y="124" fill="#CCCCCC" font-size="10">Independiente de la selección.</text>
+
+  <!-- Code examples -->
+  <rect x="24" y="132" width="230" height="72" fill="#1A1000" rx="3"/>
+  <text x="32" y="148" fill="#EA7600" font-size="9" font-family="monospace">bpy.data.objects["Cube"]</text>
+  <text x="32" y="162" fill="#EA7600" font-size="9" font-family="monospace">bpy.data.materials.get("Mat")</text>
+  <text x="32" y="176" fill="#EA7600" font-size="9" font-family="monospace">bpy.data.scenes["Scene"]</text>
+  <text x="32" y="190" fill="#EA7600" font-size="9" font-family="monospace">bpy.data.images["normal.png"]</text>
+
+  <!-- Key note -->
+  <text x="30" y="220" fill="#888" font-size="9">Siempre disponible — no depende</text>
+  <text x="30" y="232" fill="#888" font-size="9">de lo que esté activo en la UI</text>
+
+  <!-- ═══════ CARD 2: bpy.context ═══════ (x=279) -->
+  <rect x="279" y="36" width="242" height="196" fill="#1A2030" rx="4" stroke="#4772B3" stroke-width="1.5"/>
+  <rect x="279" y="36" width="242" height="32" fill="#1E2840" rx="4"/>
+  <rect x="279" y="56" width="242" height="12" fill="#1E2840"/>
+  <text x="291" y="57" fill="#4772B3" font-size="14" font-weight="bold">bpy.context</text>
+  <text x="291" y="76" fill="#6090C8" font-size="10">¿Qué está activo ahora?</text>
+
+  <!-- Description -->
+  <text x="291" y="96"  fill="#CCCCCC" font-size="10">Estado actual de la UI de Blender.</text>
+  <text x="291" y="110" fill="#CCCCCC" font-size="10">Refleja la selección, el modo y</text>
+  <text x="291" y="124" fill="#CCCCCC" font-size="10">la escena en tiempo real.</text>
+
+  <!-- Code examples -->
+  <rect x="285" y="132" width="230" height="72" fill="#101520" rx="3"/>
+  <text x="293" y="148" fill="#4772B3" font-size="9" font-family="monospace">bpy.context.active_object</text>
+  <text x="293" y="162" fill="#4772B3" font-size="9" font-family="monospace">bpy.context.selected_objects</text>
+  <text x="293" y="176" fill="#4772B3" font-size="9" font-family="monospace">bpy.context.scene</text>
+  <text x="293" y="190" fill="#4772B3" font-size="9" font-family="monospace">bpy.context.mode</text>
+
+  <!-- Key note -->
+  <text x="291" y="220" fill="#888" font-size="9">Cambia con cada acción del usuario.</text>
+  <text x="291" y="232" fill="#888" font-size="9">Mayormente read-only desde scripts</text>
+
+  <!-- ═══════ CARD 3: bpy.ops ═══════ (x=540) -->
+  <rect x="540" y="36" width="242" height="196" fill="#182018" rx="4" stroke="#4A9A4A" stroke-width="1.5"/>
+  <rect x="540" y="36" width="242" height="32" fill="#1E2A1E" rx="4"/>
+  <rect x="540" y="56" width="242" height="12" fill="#1E2A1E"/>
+  <text x="552" y="57" fill="#4A9A4A" font-size="14" font-weight="bold">bpy.ops</text>
+  <text x="552" y="76" fill="#6ABB6A" font-size="10">¿Qué puedo hacer?</text>
+
+  <!-- Description -->
+  <text x="552" y="96"  fill="#CCCCCC" font-size="10">Operadores — equivalentes Python</text>
+  <text x="552" y="110" fill="#CCCCCC" font-size="10">de cada botón y atajo de la UI.</text>
+  <text x="552" y="124" fill="#CCCCCC" font-size="10">Registran en el historial de undo.</text>
+
+  <!-- Code examples -->
+  <rect x="546" y="132" width="230" height="72" fill="#101510" rx="3"/>
+  <text x="554" y="148" fill="#4A9A4A" font-size="9" font-family="monospace">bpy.ops.mesh.primitive_cube_add()</text>
+  <text x="554" y="162" fill="#4A9A4A" font-size="9" font-family="monospace">bpy.ops.object.select_all()</text>
+  <text x="554" y="176" fill="#4A9A4A" font-size="9" font-family="monospace">bpy.ops.object.delete()</text>
+  <text x="554" y="190" fill="#4A9A4A" font-size="9" font-family="monospace">bpy.ops.object.bake()</text>
+
+  <!-- Key note -->
+  <text x="552" y="220" fill="#888" font-size="9">Context-dependent: puede fallar si</text>
+  <text x="552" y="232" fill="#888" font-size="9">la selección o el modo son incorrectos</text>
+
+</svg>

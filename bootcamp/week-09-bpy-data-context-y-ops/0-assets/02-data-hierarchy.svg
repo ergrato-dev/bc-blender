@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 262" width="800" height="262" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="262" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">bpy.data — Jerarquía de ID Blocks</text>
+  <text x="230" y="18" fill="#999" font-size="11">  los bloques se linkean entre sí; bpy.data los expone a todos por nombre</text>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       BOX COLORS:
+       Scene:    border #EA7600 (orange)
+       Object:   border #4772B3 (blue)
+       Mesh:     border #4A9A4A (green)
+       Material: border #9966CC (purple)
+  ════════════════════════════════════════════════════════════ -->
+
+  <!-- ── BOX 1: SCENE (left) ── -->
+  <rect x="20" y="44" width="170" height="88" fill="#222" rx="4" stroke="#EA7600" stroke-width="1.5"/>
+  <rect x="20" y="44" width="170" height="20" fill="#3A2200" rx="4"/>
+  <rect x="20" y="56" width="170" height="8"  fill="#3A2200"/>
+  <text x="30" y="58" fill="#EA7600" font-size="10" font-weight="bold">SCENE</text>
+  <text x="30" y="58" fill="#777" font-size="9" text-anchor="end" x="185">bpy.types.Scene</text>
+  <text x="30" y="75" fill="#888" font-size="9" font-family="monospace">bpy.data.scenes["Scene"]</text>
+  <text x="30" y="91" fill="#CCCCCC" font-size="9" font-family="monospace">.objects  →  colección</text>
+  <text x="30" y="105" fill="#CCCCCC" font-size="9" font-family="monospace">.render   →  RenderSettings</text>
+  <text x="30" y="119" fill="#CCCCCC" font-size="9" font-family="monospace">.frame_current  →  int</text>
+
+  <!-- Arrow Scene → Object: horizontal right -->
+  <!-- Line from right edge of Scene box (x=190) to left edge of Object box (x=225) -->
+  <line x1="190" y1="88" x2="224" y2="88" stroke="#EA7600" stroke-width="1.5"/>
+  <polygon points="221,84 229,88 221,92" fill="#EA7600"/>
+  <text x="194" y="83" fill="#EA7600" font-size="8" font-family="monospace">.objects[i]</text>
+
+  <!-- ── BOX 2: OBJECT (center) ── -->
+  <rect x="229" y="44" width="185" height="110" fill="#222" rx="4" stroke="#4772B3" stroke-width="1.5"/>
+  <rect x="229" y="44" width="185" height="20" fill="#1E2840" rx="4"/>
+  <rect x="229" y="56" width="185" height="8"  fill="#1E2840"/>
+  <text x="239" y="58" fill="#4772B3" font-size="10" font-weight="bold">OBJECT</text>
+  <text x="239" y="76" fill="#888" font-size="9" font-family="monospace">bpy.data.objects["Cube"]</text>
+  <text x="239" y="92" fill="#CCCCCC" font-size="9" font-family="monospace">.name      →  "Cube"</text>
+  <text x="239" y="106" fill="#CCCCCC" font-size="9" font-family="monospace">.type      →  'MESH'</text>
+  <text x="239" y="120" fill="#CCCCCC" font-size="9" font-family="monospace">.location  →  Vector</text>
+  <text x="239" y="134" fill="#CCCCCC" font-size="9" font-family="monospace">.hide_viewport  →  bool</text>
+
+  <!-- Arrow Object → Mesh: horizontal right with label .data -->
+  <!-- Line from right edge of Object (x=414) to Mesh box (x=448) -->
+  <line x1="414" y1="76" x2="447" y2="76" stroke="#4772B3" stroke-width="1.5"/>
+  <polygon points="444,72 452,76 444,80" fill="#4772B3"/>
+  <text x="418" y="71" fill="#4772B3" font-size="8" font-family="monospace">.data</text>
+
+  <!-- ── BOX 3: MESH (top right) ── -->
+  <rect x="452" y="44" width="200" height="88" fill="#222" rx="4" stroke="#4A9A4A" stroke-width="1.5"/>
+  <rect x="452" y="44" width="200" height="20" fill="#182018" rx="4"/>
+  <rect x="452" y="56" width="200" height="8"  fill="#182018"/>
+  <text x="462" y="58" fill="#4A9A4A" font-size="10" font-weight="bold">MESH</text>
+  <text x="462" y="76" fill="#888" font-size="9" font-family="monospace">bpy.data.meshes["Cube"]</text>
+  <text x="462" y="92" fill="#CCCCCC" font-size="9" font-family="monospace">.vertices  →  MeshVertices</text>
+  <text x="462" y="106" fill="#CCCCCC" font-size="9" font-family="monospace">.polygons  →  MeshPolygons</text>
+  <text x="462" y="120" fill="#CCCCCC" font-size="9" font-family="monospace">.uv_layers →  UVLoopLayers</text>
+
+  <!-- Arrow Mesh → Material: vertical down -->
+  <!-- From bottom-center of Mesh box (x=552, y=132) to top of Material box (y=158) -->
+  <line x1="552" y1="132" x2="552" y2="156" stroke="#4A9A4A" stroke-width="1.5"/>
+  <polygon points="548,153 556,153 552,161" fill="#4A9A4A"/>
+  <text x="556" y="148" fill="#4A9A4A" font-size="8" font-family="monospace">.materials[0]</text>
+
+  <!-- ── BOX 4: MATERIAL (bottom right) ── -->
+  <rect x="452" y="161" width="200" height="80" fill="#222" rx="4" stroke="#9966CC" stroke-width="1.5"/>
+  <rect x="452" y="161" width="200" height="20" fill="#1E1030" rx="4"/>
+  <rect x="452" y="173" width="200" height="8"  fill="#1E1030"/>
+  <text x="462" y="175" fill="#9966CC" font-size="10" font-weight="bold">MATERIAL</text>
+  <text x="462" y="193" fill="#888" font-size="9" font-family="monospace">bpy.data.materials["Mat"]</text>
+  <text x="462" y="209" fill="#CCCCCC" font-size="9" font-family="monospace">.use_nodes  →  True</text>
+  <text x="462" y="225" fill="#CCCCCC" font-size="9" font-family="monospace">.node_tree  →  NodeTree</text>
+
+  <!-- ── bpy.context shortcut ── -->
+  <!-- Dashed arrow from bpy.context box down to Object box -->
+  <rect x="229" y="172" width="185" height="38" fill="#181820" rx="4" stroke="#4772B3" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="239" y="187" fill="#4772B3" font-size="9" font-family="monospace">bpy.context.active_object</text>
+  <text x="239" y="202" fill="#666" font-size="9">→ referencia al mismo OBJECT</text>
+  <!-- Dashed line connecting context box to Object box -->
+  <line x1="321" y1="172" x2="321" y2="154" stroke="#4772B3" stroke-width="1" stroke-dasharray="3,2"/>
+  <polygon points="317,156 325,156 321,150" fill="#4772B3" opacity="0.6"/>
+
+  <!-- ── Footer note ── -->
+  <line x1="0" y1="244" x2="800" y2="244" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="20" y="257" fill="#555" font-size="9">bpy.data es un namespace PLANO — todos los ID blocks están al mismo nivel aunque los datos formen jerarquías a través de sus referencias.</text>
+
+</svg>
