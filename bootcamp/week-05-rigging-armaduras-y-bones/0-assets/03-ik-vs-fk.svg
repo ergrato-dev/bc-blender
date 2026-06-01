@@ -1,0 +1,106 @@
+<svg width="800" height="320" viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="320" fill="#111111"/>
+  <text x="400" y="26" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#EA7600">
+    FK vs IK — CINEMÁTICA DIRECTA E INVERSA
+  </text>
+  <line x1="400" y1="40" x2="400" y2="295" stroke="#2A2A2A" stroke-width="1"/>
+
+  <!-- ═══ LEFT: FK ═══ -->
+  <text x="200" y="56" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#CCCCCC">FK — Forward Kinematics</text>
+  <text x="200" y="70" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">Rota cada bone desde la raíz hacia la punta</text>
+
+  <!-- FK arm pose: each bone rotated manually -->
+  <g transform="translate(100, 190)">
+    <!-- Upper arm (pointing right) -->
+    <line x1="0" y1="0" x2="90" y2="-20" stroke="#EA7600" stroke-width="4" stroke-linecap="round"/>
+    <!-- Elbow joint -->
+    <circle cx="90" cy="-20" r="6" fill="#EA7600"/>
+    <!-- Forearm (angled down) -->
+    <line x1="90" y1="-20" x2="160" y2="30" stroke="#EA7600" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Wrist joint -->
+    <circle cx="160" cy="30" r="5" fill="#EA7600" opacity="0.8"/>
+    <!-- Hand -->
+    <line x1="160" y1="30" x2="195" y2="20" stroke="#EA7600" stroke-width="3" stroke-linecap="round"/>
+    <!-- End effector -->
+    <circle cx="195" cy="20" r="4" fill="#CCCCCC"/>
+
+    <!-- Rotation arrows on each joint -->
+    <!-- Shoulder rotation -->
+    <path d="M -20,-10 A 22,22 0 0 1 5,-25" fill="none" stroke="#44AA44" stroke-width="1.5"/>
+    <polygon points="5,-25 -4,-30 -3,-18" fill="#44AA44"/>
+    <text x="-40" y="-8" font-family="'Segoe UI', sans-serif" font-size="8" fill="#44AA44">①R</text>
+
+    <!-- Elbow rotation -->
+    <path d="M 75,-35 A 16,16 0 0 1 95,-5" fill="none" stroke="#44AA44" stroke-width="1.5"/>
+    <polygon points="95,-5 88,-13 99,-12" fill="#44AA44"/>
+    <text x="80" y="-38" font-family="'Segoe UI', sans-serif" font-size="8" fill="#44AA44">②R</text>
+
+    <!-- Wrist rotation -->
+    <path d="M 148,20 A 12,12 0 0 1 168,44" fill="none" stroke="#44AA44" stroke-width="1.5"/>
+    <polygon points="168,44 158,44 164,34" fill="#44AA44"/>
+    <text x="152" y="18" font-family="'Segoe UI', sans-serif" font-size="8" fill="#44AA44">③R</text>
+
+    <!-- Shoulder anchor -->
+    <circle cx="0" cy="0" r="7" fill="#333333" stroke="#EA7600" stroke-width="1.5"/>
+  </g>
+
+  <!-- FK pros/cons -->
+  <rect x="20" y="236" width="360" height="52" rx="3" fill="#141414" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="30" y="251" font-family="'Segoe UI', sans-serif" font-size="8" fill="#44AA44">✓ Control artístico preciso</text>
+  <text x="30" y="263" font-family="'Segoe UI', sans-serif" font-size="8" fill="#44AA44">✓ Ideal para gestos y arcos de movimiento</text>
+  <text x="30" y="275" font-family="'Segoe UI', sans-serif" font-size="8" fill="#AA4444">✗ Difícil posicionar la mano en un punto exacto</text>
+
+  <!-- ═══ RIGHT: IK ═══ -->
+  <text x="600" y="56" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#CCCCCC">IK — Inverse Kinematics</text>
+  <text x="600" y="70" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">Mueve el extremo, los bones se calculan solos</text>
+
+  <!-- IK arm: end effector moved, chain follows -->
+  <g transform="translate(500, 190)">
+    <!-- Upper arm -->
+    <line x1="0" y1="0" x2="70" y2="-50" stroke="#4488EA" stroke-width="4" stroke-linecap="round"/>
+    <!-- Elbow -->
+    <circle cx="70" cy="-50" r="6" fill="#4488EA"/>
+    <!-- Forearm -->
+    <line x1="70" y1="-50" x2="150" y2="-30" stroke="#4488EA" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Wrist -->
+    <circle cx="150" cy="-30" r="5" fill="#4488EA" opacity="0.8"/>
+    <!-- Hand -->
+    <line x1="150" y1="-30" x2="185" y2="-22" stroke="#4488EA" stroke-width="3" stroke-linecap="round"/>
+    <!-- IK Target (what the animator moves) -->
+    <circle cx="185" cy="-22" r="8" fill="none" stroke="#FFFF44" stroke-width="2"/>
+    <line x1="179" y1="-28" x2="191" y2="-16" stroke="#FFFF44" stroke-width="1.5"/>
+    <line x1="179" y1="-16" x2="191" y2="-28" stroke="#FFFF44" stroke-width="1.5"/>
+    <text x="195" y="-18" font-family="'Segoe UI', sans-serif" font-size="8" fill="#FFFF44">IK Target</text>
+    <text x="195" y="-5" font-family="'Segoe UI', sans-serif" font-size="8" fill="#777777">(solo esto mueves)</text>
+
+    <!-- Pole target -->
+    <circle cx="70" cy="-100" r="5" fill="none" stroke="#AA44AA" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <line x1="70" y1="-50" x2="70" y2="-95" stroke="#AA44AA" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="78" y="-100" font-family="'Segoe UI', sans-serif" font-size="8" fill="#AA44AA">Pole Target</text>
+    <text x="78" y="-88" font-family="'Segoe UI', sans-serif" font-size="8" fill="#555555">(orienta el codo)</text>
+
+    <!-- "Auto calculated" label on bones -->
+    <text x="20" y="-40" font-family="'Segoe UI', sans-serif" font-size="8" fill="#4488EA" opacity="0.8">auto</text>
+    <text x="90" y="-50" font-family="'Segoe UI', sans-serif" font-size="8" fill="#4488EA" opacity="0.8">auto</text>
+
+    <!-- Shoulder anchor -->
+    <circle cx="0" cy="0" r="7" fill="#333333" stroke="#4488EA" stroke-width="1.5"/>
+
+    <!-- Move arrow on IK target -->
+    <line x1="185" y1="-22" x2="215" y2="-55" stroke="#FFFF44" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <polygon points="215,-55 204,-50 208,-40" fill="#FFFF44"/>
+  </g>
+
+  <!-- IK pros/cons -->
+  <rect x="420" y="236" width="360" height="52" rx="3" fill="#141414" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="430" y="251" font-family="'Segoe UI', sans-serif" font-size="8" fill="#44AA44">✓ Posicionar extremo en punto exacto = inmediato</text>
+  <text x="430" y="263" font-family="'Segoe UI', sans-serif" font-size="8" fill="#44AA44">✓ Ideal para pies en suelo, manos en objetos</text>
+  <text x="430" y="275" font-family="'Segoe UI', sans-serif" font-size="8" fill="#AA4444">✗ Menos control artístico sin pole target</text>
+
+  <!-- bpy note -->
+  <rect x="10" y="295" width="780" height="18" rx="3" fill="#141414" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="400" y="308" text-anchor="middle" font-family="'Courier New', monospace" font-size="8.5" fill="#EA7600">
+    ik = pbone.constraints.new('IK')  ·  ik.target = empty  ·  ik.chain_count = 2  ·  ik.pole_target = pole
+  </text>
+</svg>

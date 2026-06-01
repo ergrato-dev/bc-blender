@@ -1,0 +1,86 @@
+<svg width="800" height="320" viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="320" fill="#111111"/>
+  <text x="400" y="26" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#EA7600">
+    JERARQUÍA DE RIG — PARENT-CHILD Y CADENAS DE BONES
+  </text>
+
+  <!-- Tree diagram -->
+  <!-- ROOT -->
+  <rect x="340" y="44" width="120" height="26" rx="4" fill="#1A1A1A" stroke="#EA7600" stroke-width="2"/>
+  <text x="400" y="61" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#EA7600">ROOT</text>
+
+  <!-- Line down from ROOT -->
+  <line x1="400" y1="70" x2="400" y2="90" stroke="#EA7600" stroke-width="1.5"/>
+
+  <!-- HIPS -->
+  <rect x="340" y="90" width="120" height="26" rx="4" fill="#1A1A1A" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="400" y="107" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#CCCCCC">Hips</text>
+
+  <!-- Branch from HIPS -->
+  <line x1="400" y1="116" x2="400" y2="130" stroke="#555555" stroke-width="1"/>
+  <!-- Left branch -->
+  <line x1="200" y1="130" x2="600" y2="130" stroke="#555555" stroke-width="1"/>
+  <line x1="200" y1="130" x2="200" y2="144" stroke="#555555" stroke-width="1"/>
+  <line x1="400" y1="130" x2="400" y2="144" stroke="#555555" stroke-width="1"/>
+  <line x1="600" y1="130" x2="600" y2="144" stroke="#555555" stroke-width="1"/>
+
+  <!-- LEFT LEG chain -->
+  <rect x="140" y="144" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#4488EA" stroke-width="1.5"/>
+  <text x="200" y="160" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#4488EA">UpperLeg.L</text>
+  <line x1="200" y1="168" x2="200" y2="180" stroke="#4488EA" stroke-width="1"/>
+  <rect x="140" y="180" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#4488EA" stroke-width="1.5"/>
+  <text x="200" y="196" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#4488EA">LowerLeg.L</text>
+  <line x1="200" y1="204" x2="200" y2="216" stroke="#4488EA" stroke-width="1"/>
+  <rect x="140" y="216" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#4488EA" stroke-width="1.5"/>
+  <text x="200" y="232" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#4488EA">Foot.L</text>
+
+  <!-- SPINE chain (center) -->
+  <rect x="340" y="144" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#44AA44" stroke-width="1.5"/>
+  <text x="400" y="160" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#44AA44">Spine_01</text>
+  <line x1="400" y1="168" x2="400" y2="180" stroke="#44AA44" stroke-width="1"/>
+  <rect x="340" y="180" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#44AA44" stroke-width="1.5"/>
+  <text x="400" y="196" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#44AA44">Chest</text>
+  <!-- Branch from Chest -->
+  <line x1="400" y1="204" x2="400" y2="218" stroke="#555555" stroke-width="1"/>
+  <line x1="340" y1="218" x2="460" y2="218" stroke="#555555" stroke-width="1"/>
+  <line x1="340" y1="218" x2="340" y2="230" stroke="#555555" stroke-width="1"/>
+  <line x1="460" y1="218" x2="460" y2="230" stroke="#555555" stroke-width="1"/>
+  <!-- Arms from chest -->
+  <rect x="280" y="230" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="340" y="246" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">UpperArm.L</text>
+  <line x1="340" y1="254" x2="340" y2="266" stroke="#EA7600" stroke-width="1"/>
+  <rect x="280" y="266" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="340" y="282" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">Forearm.L</text>
+  <line x1="340" y1="290" x2="340" y2="300" stroke="#EA7600" stroke-width="1"/>
+  <rect x="280" y="300" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#EA7600" stroke-width="1.5"/>
+  <text x="340" y="316" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#EA7600">Hand.L</text>
+
+  <!-- Neck/Head from chest right side -->
+  <rect x="400" y="230" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#44AA44" stroke-width="1.5"/>
+  <text x="460" y="246" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#44AA44">Neck</text>
+  <line x1="460" y1="254" x2="460" y2="266" stroke="#44AA44" stroke-width="1"/>
+  <rect x="400" y="266" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#44AA44" stroke-width="1.5"/>
+  <text x="460" y="282" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#44AA44">Head</text>
+
+  <!-- RIGHT LEG chain -->
+  <rect x="540" y="144" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#AA44AA" stroke-width="1.5"/>
+  <text x="600" y="160" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#AA44AA">UpperLeg.R</text>
+  <line x1="600" y1="168" x2="600" y2="180" stroke="#AA44AA" stroke-width="1"/>
+  <rect x="540" y="180" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#AA44AA" stroke-width="1.5"/>
+  <text x="600" y="196" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#AA44AA">LowerLeg.R</text>
+  <line x1="600" y1="204" x2="600" y2="216" stroke="#AA44AA" stroke-width="1"/>
+  <rect x="540" y="216" width="120" height="24" rx="3" fill="#1A1A1A" stroke="#AA44AA" stroke-width="1.5"/>
+  <text x="600" y="232" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#AA44AA">Foot.R</text>
+
+  <!-- Legend -->
+  <rect x="10" y="292" width="88" height="14" rx="3" fill="#1A1A1A" stroke="#EA7600" stroke-width="1"/>
+  <text x="54" y="303" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#EA7600">Brazo</text>
+  <rect x="106" y="292" width="88" height="14" rx="3" fill="#1A1A1A" stroke="#44AA44" stroke-width="1"/>
+  <text x="150" y="303" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#44AA44">Columna</text>
+  <rect x="202" y="292" width="88" height="14" rx="3" fill="#1A1A1A" stroke="#4488EA" stroke-width="1"/>
+  <text x="246" y="303" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#4488EA">Pierna.L</text>
+  <rect x="298" y="292" width="88" height="14" rx="3" fill="#1A1A1A" stroke="#AA44AA" stroke-width="1"/>
+  <text x="342" y="303" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#AA44AA">Pierna.R</text>
+  <text x="600" y="303" font-family="'Courier New', monospace" font-size="8" fill="#555555">bone.parent  ·  bone.children  ·  bone.use_connect</text>
+</svg>
