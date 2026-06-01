@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" font-family="system-ui,-apple-system,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 415" width="800" height="415" font-family="system-ui,-apple-system,sans-serif">
 
   <!-- Background -->
-  <rect width="800" height="290" fill="#1A1A1A"/>
+  <rect width="800" height="415" fill="#1A1A1A"/>
 
   <!-- Header -->
   <rect width="800" height="28" fill="#2E2E2E"/>
@@ -29,7 +29,6 @@
   <line x1="222" y1="109" x2="222" y2="89" stroke="#EA7600" stroke-width="1" stroke-dasharray="2,2" opacity="0.6"/>
   <line x1="246" y1="109" x2="246" y2="90" stroke="#EA7600" stroke-width="1" stroke-dasharray="2,2" opacity="0.6"/>
   <!-- Arrow indicating brush direction -->
-  <line x1="210" y1="78" x2="210" y2="86" stroke="#CCCCCC" stroke-width="1.5" marker-end="url(#arrow)"/>
   <polygon points="207,80 213,80 210,87" fill="#CCCCCC" opacity="0.8"/>
 
   <!-- Card 2: Smooth (x=277, y=36) -->
@@ -120,18 +119,78 @@
   <line x1="655" y1="218" x2="685" y2="218" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
   <text x="640" y="229" fill="#777" font-size="9">estrecho</text>
 
+  <!-- ═══════════════ ROW 3 ═══════════════ -->
+
+  <!-- Card 7: Inflate / Deflate (x=18, y=276) -->
+  <rect x="18" y="276" width="245" height="108" fill="#2E2E2E" rx="4" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="28" y="296" fill="#EA7600" font-size="12" font-weight="bold">Inflate / Deflate</text>
+  <text x="28" y="312" fill="#CCCCCC" font-size="10">Expande la superficie</text>
+  <text x="28" y="326" fill="#CCCCCC" font-size="10">a lo largo de las</text>
+  <text x="28" y="340" fill="#CCCCCC" font-size="10">normales locales.</text>
+  <text x="28" y="354" fill="#CCCCCC" font-size="10">Hincha zonas suaves.</text>
+  <text x="28" y="374" fill="#777" font-size="10">Ctrl → Deflate (aplana hacia adentro)</text>
+  <!-- Icon: surface with inflate bump expanding outward along normals -->
+  <!-- Reference flat surface (dashed) -->
+  <path d="M 158,360 L 260,360" stroke="#4A4A4A" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <!-- Inflate bump (expanding outward) -->
+  <path d="M 162,360 Q 172,342 186,326 Q 198,312 210,308 Q 222,312 234,326 Q 248,342 258,360" stroke="#EA7600" stroke-width="2" fill="#2A1A10" fill-opacity="0.5"/>
+  <!-- Normal arrows pointing outward from bump surface -->
+  <!-- Left flank normal -->
+  <line x1="184" y1="327" x2="175" y2="313" stroke="#CCCCCC" stroke-width="1.2"/>
+  <polygon points="172,315 178,311 175,306" fill="#CCCCCC" opacity="0.75"/>
+  <!-- Peak normal -->
+  <line x1="210" y1="309" x2="210" y2="295" stroke="#CCCCCC" stroke-width="1.2"/>
+  <polygon points="207,297 213,297 210,291" fill="#CCCCCC" opacity="0.75"/>
+  <!-- Right flank normal -->
+  <line x1="236" y1="327" x2="245" y2="313" stroke="#CCCCCC" stroke-width="1.2"/>
+  <polygon points="242,315 248,311 245,306" fill="#CCCCCC" opacity="0.75"/>
+
+  <!-- Card 8: Mask (x=277, y=276) -->
+  <rect x="277" y="276" width="245" height="108" fill="#2E2E2E" rx="4" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="287" y="296" fill="#EA7600" font-size="12" font-weight="bold">Mask</text>
+  <text x="287" y="312" fill="#CCCCCC" font-size="10">Pinta una máscara.</text>
+  <text x="287" y="326" fill="#CCCCCC" font-size="10">Zonas enmascaradas</text>
+  <text x="287" y="340" fill="#CCCCCC" font-size="10">quedan protegidas</text>
+  <text x="287" y="354" fill="#CCCCCC" font-size="10">de otros brushes.</text>
+  <text x="287" y="374" fill="#777" font-size="10">M · Ctrl+I invertir · Alt+M borrar · B box</text>
+  <!-- Icon: surface split into masked vs active regions -->
+  <!-- Surface background -->
+  <rect x="352" y="295" width="152" height="68" fill="#252525" rx="3" stroke="#3A3A3A" stroke-width="1"/>
+  <!-- Masked region (left half, hatched) -->
+  <rect x="354" y="297" width="68" height="64" fill="#333333" rx="2"/>
+  <!-- Hatching lines in masked region -->
+  <line x1="354" y1="305" x2="362" y2="297" stroke="#555" stroke-width="0.8"/>
+  <line x1="354" y1="316" x2="373" y2="297" stroke="#555" stroke-width="0.8"/>
+  <line x1="354" y1="327" x2="384" y2="297" stroke="#555" stroke-width="0.8"/>
+  <line x1="354" y1="338" x2="395" y2="297" stroke="#555" stroke-width="0.8"/>
+  <line x1="354" y1="349" x2="406" y2="297" stroke="#555" stroke-width="0.8"/>
+  <line x1="354" y1="360" x2="417" y2="297" stroke="#555" stroke-width="0.8"/>
+  <line x1="357" y1="361" x2="422" y2="297" stroke="#555" stroke-width="0.8"/>
+  <!-- Mask label -->
+  <text x="388" y="330" fill="#888" font-size="8" text-anchor="middle">MASKED</text>
+  <text x="388" y="341" fill="#666" font-size="8" text-anchor="middle">protegido</text>
+  <!-- Vertical divider -->
+  <line x1="422" y1="297" x2="422" y2="361" stroke="#888" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <!-- Active region (right half) -->
+  <rect x="423" y="297" width="79" height="64" fill="#1C201C" rx="2"/>
+  <!-- Brush stroke suggestion in active area -->
+  <path d="M 435,320 Q 448,315 455,322 Q 462,329 472,324 Q 480,318 490,322" stroke="#5ABF5A" stroke-width="2" fill="none" opacity="0.7"/>
+  <!-- Active label -->
+  <text x="462" y="340" fill="#4A9A4A" font-size="8" text-anchor="middle">ACTIVO</text>
+  <text x="462" y="351" fill="#3A7A3A" font-size="8" text-anchor="middle">editable</text>
+
   <!-- Footer legend -->
-  <line x1="0" y1="272" x2="800" y2="272" stroke="#333" stroke-width="1"/>
-  <text x="20" y="285" fill="#888" font-size="10">Todos los brushes: radio</text>
-  <text x="133" y="285" fill="#EA7600" font-size="10" font-weight="bold">F</text>
-  <text x="143" y="285" fill="#888" font-size="10">· fuerza</text>
-  <text x="190" y="285" fill="#EA7600" font-size="10" font-weight="bold">Shift+F</text>
-  <text x="235" y="285" fill="#888" font-size="10">· suavizar temporal</text>
-  <text x="344" y="285" fill="#EA7600" font-size="10" font-weight="bold">Shift</text>
-  <text x="374" y="285" fill="#888" font-size="10">· invertir</text>
-  <text x="422" y="285" fill="#EA7600" font-size="10" font-weight="bold">Ctrl</text>
-  <text x="445" y="285" fill="#888" font-size="10">· Mask brush</text>
-  <text x="516" y="285" fill="#EA7600" font-size="10" font-weight="bold">M</text>
-  <text x="526" y="285" fill="#888" font-size="10">· simetría X en header del Sculpt Mode</text>
+  <line x1="0" y1="396" x2="800" y2="396" stroke="#333" stroke-width="1"/>
+  <text x="20" y="409" fill="#888" font-size="10">Todos los brushes: radio</text>
+  <text x="133" y="409" fill="#EA7600" font-size="10" font-weight="bold">F</text>
+  <text x="143" y="409" fill="#888" font-size="10">· fuerza</text>
+  <text x="190" y="409" fill="#EA7600" font-size="10" font-weight="bold">Shift+F</text>
+  <text x="235" y="409" fill="#888" font-size="10">· suavizar temporal</text>
+  <text x="344" y="409" fill="#EA7600" font-size="10" font-weight="bold">Shift</text>
+  <text x="374" y="409" fill="#888" font-size="10">· invertir</text>
+  <text x="422" y="409" fill="#EA7600" font-size="10" font-weight="bold">Ctrl</text>
+  <text x="445" y="409" fill="#888" font-size="10">· Mask brush</text>
+  <text x="516" y="409" fill="#EA7600" font-size="10" font-weight="bold">M</text>
+  <text x="526" y="409" fill="#888" font-size="10">· simetría X en header del Sculpt Mode</text>
 
 </svg>
