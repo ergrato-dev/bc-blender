@@ -1,0 +1,75 @@
+<svg width="800" height="320" viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="320" fill="#111111"/>
+  <text x="400" y="26" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#EA7600">
+    UV MAPPING — DE 3D A 2D
+  </text>
+  <line x1="400" y1="40" x2="400" y2="300" stroke="#2A2A2A" stroke-width="1"/>
+
+  <!-- LEFT: 3D Cube with seams -->
+  <text x="200" y="56" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#CCCCCC">Mesh 3D con Seams</text>
+
+  <g transform="translate(200, 175)">
+    <!-- Cube faces -->
+    <polygon points="-70,-50 70,-50 70,50 -70,50" fill="#1A1A1A" stroke="#2E2E2E" stroke-width="1"/>
+    <polygon points="70,-50 100,-75 100,25 70,50" fill="#141414" stroke="#2E2E2E" stroke-width="1"/>
+    <polygon points="-70,-50 100,-75 70,-50" fill="#222222" stroke="#2E2E2E" stroke-width="1" opacity="0.8"/>
+    <!-- Seams (red edges) -->
+    <line x1="-70" y1="-50" x2="-70" y2="50" stroke="#FF4444" stroke-width="2.5"/>
+    <line x1="70" y1="-50" x2="70" y2="50" stroke="#FF4444" stroke-width="2.5"/>
+    <line x1="-70" y1="-50" x2="70" y2="-50" stroke="#FF4444" stroke-width="2.5"/>
+    <line x1="-70" y1="50" x2="70" y2="50" stroke="#FF4444" stroke-width="2.5"/>
+    <!-- Vertices -->
+    <circle cx="-70" cy="-50" r="3" fill="#EA7600"/>
+    <circle cx="70" cy="-50" r="3" fill="#EA7600"/>
+    <circle cx="70" cy="50" r="3" fill="#EA7600"/>
+    <circle cx="-70" cy="50" r="3" fill="#EA7600"/>
+  </g>
+
+  <text x="200" y="252" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#FF4444">rojo = seams marcados</text>
+  <text x="200" y="265" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">Ctrl+E > Mark Seam</text>
+
+  <!-- Arrow -->
+  <text x="400" y="178" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="22" fill="#EA7600">→</text>
+  <text x="400" y="196" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" fill="#555555">U > Unwrap</text>
+
+  <!-- RIGHT: UV Editor space -->
+  <text x="600" y="56" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#CCCCCC">UV Editor (2D)</text>
+
+  <!-- UV space background -->
+  <rect x="450" y="68" width="300" height="220" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1"/>
+  <!-- Grid -->
+  <line x1="600" y1="68" x2="600" y2="288" stroke="#222222" stroke-width="0.5"/>
+  <line x1="450" y1="178" x2="750" y2="178" stroke="#222222" stroke-width="0.5"/>
+  <!-- UV cross unfold (cube unfolded) -->
+  <g transform="translate(530, 103)">
+    <!-- Cross shape: center, top, bottom, left, right -->
+    <!-- Center face (front) -->
+    <rect x="30" y="50" width="60" height="60" fill="#1E2A1E" stroke="#EA7600" stroke-width="1.5"/>
+    <!-- Top face -->
+    <rect x="30" y="-10" width="60" height="60" fill="#1A2A2A" stroke="#EA7600" stroke-width="1.5"/>
+    <!-- Bottom face -->
+    <rect x="30" y="110" width="60" height="60" fill="#1A2A2A" stroke="#EA7600" stroke-width="1.5"/>
+    <!-- Left face -->
+    <rect x="-30" y="50" width="60" height="60" fill="#1A1E2A" stroke="#EA7600" stroke-width="1.5"/>
+    <!-- Right face -->
+    <rect x="90" y="50" width="60" height="60" fill="#1A1E2A" stroke="#EA7600" stroke-width="1.5"/>
+    <!-- Labels -->
+    <text x="60" y="85" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#777777">Front</text>
+    <text x="60" y="25" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#777777">Top</text>
+    <text x="60" y="145" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#777777">Bot</text>
+    <text x="0" y="85" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#777777">Left</text>
+    <text x="120" y="85" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#777777">Right</text>
+  </g>
+  <!-- UV space labels -->
+  <text x="452" y="282" font-family="'Segoe UI', sans-serif" font-size="8" fill="#444444">U=0</text>
+  <text x="736" y="282" font-family="'Segoe UI', sans-serif" font-size="8" fill="#444444">U=1</text>
+  <text x="452" y="74" font-family="'Segoe UI', sans-serif" font-size="8" fill="#444444">V=1</text>
+  <text x="452" y="290" font-family="'Segoe UI', sans-serif" font-size="8" fill="#444444">V=0</text>
+
+  <!-- bpy -->
+  <rect x="10" y="292" width="780" height="22" rx="3" fill="#141414" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="400" y="307" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#EA7600">
+    bpy.ops.uv.unwrap(method='ANGLE_BASED', margin=0.001)  ·  uv_layer = mesh.uv_layers.active
+  </text>
+</svg>

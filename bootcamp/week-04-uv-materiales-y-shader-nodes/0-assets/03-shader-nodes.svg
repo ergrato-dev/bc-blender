@@ -1,0 +1,133 @@
+<svg width="800" height="340" viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="340" fill="#111111"/>
+  <text x="400" y="24" text-anchor="middle"
+    font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#EA7600">
+    SHADER NODES — NODE TREE DE MATERIAL
+  </text>
+
+  <!-- Background node editor area -->
+  <rect x="10" y="36" width="780" height="256" rx="4" fill="#181818" stroke="#2A2A2A" stroke-width="1"/>
+  <!-- Dot grid -->
+  <defs>
+    <pattern id="nodegrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.6" fill="#222222"/>
+    </pattern>
+  </defs>
+  <rect x="10" y="36" width="780" height="256" fill="url(#nodegrid)"/>
+
+  <!-- ── NODE 1: Texture Coordinate ── -->
+  <rect x="24" y="80" width="138" height="90" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <rect x="24" y="80" width="138" height="18" rx="4" fill="#2E2E2E"/>
+  <rect x="24" y="92" width="138" height="6" fill="#2E2E2E"/>
+  <text x="93" y="93" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#CCCCCC">Texture Coordinate</text>
+  <!-- Outputs -->
+  <circle cx="158" cy="112" r="4" fill="#888888"/>
+  <text x="150" y="115" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">UV</text>
+  <circle cx="158" cy="126" r="4" fill="#888888"/>
+  <text x="150" y="129" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#666666">Generated</text>
+  <circle cx="158" cy="140" r="4" fill="#888888"/>
+  <text x="150" y="143" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#666666">Object</text>
+  <circle cx="158" cy="154" r="4" fill="#888888"/>
+  <text x="150" y="157" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#666666">Camera</text>
+
+  <!-- ── NODE 2: Mapping ── -->
+  <rect x="180" y="96" width="120" height="72" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <rect x="180" y="96" width="120" height="18" rx="4" fill="#2E2E2E"/>
+  <rect x="180" y="108" width="120" height="6" fill="#2E2E2E"/>
+  <text x="240" y="109" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#CCCCCC">Mapping</text>
+  <circle cx="184" cy="126" r="4" fill="#4444AA"/>
+  <text x="192" y="129" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Vector</text>
+  <circle cx="184" cy="140" r="4" fill="#4444AA"/>
+  <text x="192" y="143" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#666666">Location</text>
+  <circle cx="184" cy="154" r="4" fill="#4444AA"/>
+  <text x="192" y="157" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#666666">Scale</text>
+  <circle cx="296" cy="126" r="4" fill="#4444AA"/>
+  <text x="288" y="129" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Vector</text>
+
+  <!-- Connection: Tex Coord → Mapping -->
+  <path d="M 158,112 C 168,112 170,126 180,126" fill="none" stroke="#4444AA" stroke-width="1.5"/>
+
+  <!-- ── NODE 3: Image Texture ── -->
+  <rect x="320" y="60" width="148" height="110" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <rect x="320" y="60" width="148" height="18" rx="4" fill="#2E2E2E"/>
+  <rect x="320" y="72" width="148" height="6" fill="#2E2E2E"/>
+  <text x="394" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#CCCCCC">Image Texture</text>
+  <!-- Image preview placeholder -->
+  <rect x="328" y="82" width="132" height="48" rx="2" fill="#2A2A2A"/>
+  <text x="394" y="110" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#444444">[ imagen.png ]</text>
+  <circle cx="324" cy="120" r="4" fill="#4444AA"/>
+  <text x="332" y="123" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Vector</text>
+  <circle cx="464" cy="120" r="4" fill="#888800"/>
+  <text x="456" y="123" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Color</text>
+  <circle cx="464" cy="134" r="4" fill="#888888"/>
+  <text x="456" y="137" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#666666">Alpha</text>
+
+  <!-- Connection: Mapping → Image Texture -->
+  <path d="M 296,126 C 308,126 310,120 320,120" fill="none" stroke="#4444AA" stroke-width="1.5"/>
+
+  <!-- ── NODE 4: Principled BSDF (main) ── -->
+  <rect x="496" y="44" width="148" height="168" rx="4" fill="#1C1C1C" stroke="#EA7600" stroke-width="2"/>
+  <rect x="496" y="44" width="148" height="18" rx="4" fill="#EA7600" opacity="0.7"/>
+  <rect x="496" y="56" width="148" height="6" fill="#EA7600" opacity="0.7"/>
+  <text x="570" y="57" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="700" fill="#000000">Principled BSDF</text>
+  <!-- Inputs -->
+  <circle cx="500" cy="76" r="4" fill="#888800"/>
+  <text x="508" y="79" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#CCCCCC">Base Color</text>
+  <circle cx="500" cy="92" r="4" fill="#888888"/>
+  <text x="508" y="95" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Metallic</text>
+  <circle cx="500" cy="108" r="4" fill="#888888"/>
+  <text x="508" y="111" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Roughness</text>
+  <circle cx="500" cy="124" r="4" fill="#888888"/>
+  <text x="508" y="127" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">IOR</text>
+  <circle cx="500" cy="140" r="4" fill="#888888"/>
+  <text x="508" y="143" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Alpha</text>
+  <circle cx="500" cy="156" r="4" fill="#4444AA"/>
+  <text x="508" y="159" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Normal</text>
+  <circle cx="500" cy="172" r="4" fill="#888800"/>
+  <text x="508" y="175" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Emission Color</text>
+  <circle cx="500" cy="188" r="4" fill="#888888"/>
+  <text x="508" y="191" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Transmission</text>
+  <!-- Output -->
+  <circle cx="640" cy="76" r="4" fill="#888800"/>
+  <text x="632" y="79" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#CCCCCC">BSDF</text>
+
+  <!-- Connection: Image Texture → Principled BSDF Base Color -->
+  <path d="M 464,120 C 476,120 480,76 496,76" fill="none" stroke="#888800" stroke-width="1.5"/>
+
+  <!-- ── NODE 5: Material Output ── -->
+  <rect x="664" y="60" width="120" height="72" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <rect x="664" y="60" width="120" height="18" rx="4" fill="#2E2E2E"/>
+  <rect x="664" y="72" width="120" height="6" fill="#2E2E2E"/>
+  <text x="724" y="73" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#CCCCCC">Material Output</text>
+  <circle cx="668" cy="90" r="4" fill="#888800"/>
+  <text x="676" y="93" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#CCCCCC">Surface</text>
+  <circle cx="668" cy="106" r="4" fill="#888800"/>
+  <text x="676" y="109" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#666666">Volume</text>
+  <circle cx="668" cy="122" r="4" fill="#4444AA"/>
+  <text x="676" y="125" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#666666">Displacement</text>
+
+  <!-- Connection: BSDF → Material Output -->
+  <path d="M 640,76 C 652,76 652,90 664,90" fill="none" stroke="#888800" stroke-width="2"/>
+
+  <!-- ── BUMP NODE (side chain) ── -->
+  <rect x="320" y="188" width="120" height="60" rx="4" fill="#1C1C1C" stroke="#2E2E2E" stroke-width="1"/>
+  <rect x="320" y="188" width="120" height="16" rx="4" fill="#2E2E2E"/>
+  <text x="380" y="200" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" fill="#CCCCCC">Bump</text>
+  <circle cx="324" cy="216" r="4" fill="#888888"/>
+  <text x="332" y="219" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Height (Fac)</text>
+  <circle cx="436" cy="210" r="4" fill="#4444AA"/>
+  <text x="428" y="213" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="7.5" fill="#888888">Normal</text>
+
+  <!-- Connection: Bump → Normal -->
+  <path d="M 436,210 C 460,210 468,156 496,156" fill="none" stroke="#4444AA" stroke-width="1.5" stroke-dasharray="5,2"/>
+
+  <!-- Legend -->
+  <rect x="10" y="298" width="780" height="36" rx="3" fill="#141414" stroke="#2A2A2A" stroke-width="1"/>
+  <circle cx="30" cy="316" r="5" fill="#888800"/>
+  <text x="40" y="320" font-family="'Segoe UI', sans-serif" font-size="9" fill="#888800">Color / Shader</text>
+  <circle cx="160" cy="316" r="5" fill="#888888"/>
+  <text x="170" y="320" font-family="'Segoe UI', sans-serif" font-size="9" fill="#888888">Float / Value</text>
+  <circle cx="280" cy="316" r="5" fill="#4444AA"/>
+  <text x="290" y="320" font-family="'Segoe UI', sans-serif" font-size="9" fill="#4444AA">Vector / Normal</text>
+  <text x="500" y="320" font-family="'Courier New', monospace" font-size="8" fill="#EA7600">Shift+A → añadir nodo  ·  arrastrar socket → conectar</text>
+</svg>
