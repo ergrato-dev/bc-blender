@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 252" width="800" height="252" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="252" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">BMesh — Flujos de Trabajo</text>
+  <text x="190" y="18" fill="#999" font-size="11">  dos formas de editar geometría según el modo activo del objeto</text>
+
+  <!-- ════════ FLUJO A: Object Mode ════════ (x=16) -->
+  <rect x="16" y="34" width="364" height="204" fill="#1A1A28" rx="4" stroke="#4772B3" stroke-width="1.5"/>
+  <rect x="16" y="34" width="364" height="24" fill="#1E2840" rx="4"/>
+  <rect x="16" y="50" width="364" height="8" fill="#1E2840"/>
+  <text x="28" y="50" fill="#4772B3" font-size="11" font-weight="bold">Flujo A — Object Mode</text>
+  <text x="28" y="66" fill="#6090C8" font-size="10">el objeto NO está en Edit Mode · copia independiente</text>
+
+  <!-- Step boxes for Flujo A -->
+  <!-- Step 1 -->
+  <rect x="28" y="76" width="340" height="26" fill="#101520" rx="3"/>
+  <text x="36" y="88" fill="#888" font-size="9">1. Crear el BMesh (copia)</text>
+  <text x="36" y="99" fill="#4772B3" font-size="9" font-family="monospace">bm = bmesh.new(); bm.from_mesh(obj.data)</text>
+  <!-- Arrow down -->
+  <line x1="198" y1="102" x2="198" y2="112" stroke="#4772B3" stroke-width="1.5"/>
+  <polygon points="194,110 202,110 198,116" fill="#4772B3"/>
+  <!-- Step 2 -->
+  <rect x="28" y="116" width="340" height="26" fill="#101520" rx="3"/>
+  <text x="36" y="128" fill="#888" font-size="9">2. Editar el BMesh</text>
+  <text x="36" y="139" fill="#4772B3" font-size="9" font-family="monospace">for vert in bm.verts: vert.co.z += 0.1</text>
+  <!-- Arrow down -->
+  <line x1="198" y1="142" x2="198" y2="152" stroke="#4772B3" stroke-width="1.5"/>
+  <polygon points="194,150 202,150 198,156" fill="#4772B3"/>
+  <!-- Step 3 -->
+  <rect x="28" y="156" width="340" height="26" fill="#101520" rx="3"/>
+  <text x="36" y="168" fill="#888" font-size="9">3. Escribir cambios de vuelta</text>
+  <text x="36" y="179" fill="#4772B3" font-size="9" font-family="monospace">bm.to_mesh(obj.data); obj.data.update()</text>
+  <!-- Arrow down -->
+  <line x1="198" y1="182" x2="198" y2="192" stroke="#4772B3" stroke-width="1.5"/>
+  <polygon points="194,190 202,190 198,196" fill="#4772B3"/>
+  <!-- Step 4 -->
+  <rect x="28" y="196" width="340" height="26" fill="#2A1010" rx="3" stroke="#BF4040" stroke-width="1"/>
+  <text x="36" y="208" fill="#888" font-size="9">4. Liberar memoria (OBLIGATORIO)</text>
+  <text x="36" y="219" fill="#BF6060" font-size="9" font-family="monospace">bm.free()</text>
+
+  <!-- Side note -->
+  <text x="28" y="238" fill="#555" font-size="8">Modifica la malla sin cambiar el modo del editor.</text>
+
+  <!-- ════════ FLUJO B: Edit Mode ════════ (x=420) -->
+  <rect x="420" y="34" width="364" height="204" fill="#1A2818" rx="4" stroke="#4A9A4A" stroke-width="1.5"/>
+  <rect x="420" y="34" width="364" height="24" fill="#1E2A1E" rx="4"/>
+  <rect x="420" y="50" width="364" height="8" fill="#1E2A1E"/>
+  <text x="432" y="50" fill="#4A9A4A" font-size="11" font-weight="bold">Flujo B — Edit Mode</text>
+  <text x="432" y="66" fill="#6ABB6A" font-size="10">el objeto ESTÁ en Edit Mode · edición en tiempo real</text>
+
+  <!-- Step boxes for Flujo B -->
+  <!-- Step 1 -->
+  <rect x="432" y="76" width="340" height="26" fill="#101510" rx="3"/>
+  <text x="440" y="88" fill="#888" font-size="9">1. Obtener el BMesh activo (no copia)</text>
+  <text x="440" y="99" fill="#4A9A4A" font-size="9" font-family="monospace">bm = bmesh.from_edit_mesh(obj.data)</text>
+  <!-- Arrow down -->
+  <line x1="602" y1="102" x2="602" y2="112" stroke="#4A9A4A" stroke-width="1.5"/>
+  <polygon points="598,110 606,110 602,116" fill="#4A9A4A"/>
+  <!-- Step 2 -->
+  <rect x="432" y="116" width="340" height="26" fill="#101510" rx="3"/>
+  <text x="440" y="128" fill="#888" font-size="9">2. Editar el BMesh (el viewport actualiza)</text>
+  <text x="440" y="139" fill="#4A9A4A" font-size="9" font-family="monospace">for vert in bm.verts: vert.co.z += 0.1</text>
+  <!-- Arrow down -->
+  <line x1="602" y1="142" x2="602" y2="152" stroke="#4A9A4A" stroke-width="1.5"/>
+  <polygon points="598,150 606,150 602,156" fill="#4A9A4A"/>
+  <!-- Step 3 — different from Flujo A: update_edit_mesh -->
+  <rect x="432" y="156" width="340" height="26" fill="#101510" rx="3"/>
+  <text x="440" y="168" fill="#888" font-size="9">3. Sincronizar con la UI</text>
+  <text x="440" y="179" fill="#4A9A4A" font-size="9" font-family="monospace">bmesh.update_edit_mesh(obj.data)</text>
+  <!-- Arrow down -->
+  <line x1="602" y1="182" x2="602" y2="192" stroke="#4A9A4A" stroke-width="1.5"/>
+  <polygon points="598,190 606,190 602,196" fill="#4A9A4A"/>
+  <!-- Step 4 -->
+  <rect x="432" y="196" width="340" height="26" fill="#2A1010" rx="3" stroke="#BF4040" stroke-width="1"/>
+  <text x="440" y="208" fill="#888" font-size="9">4. Liberar memoria (OBLIGATORIO)</text>
+  <text x="440" y="219" fill="#BF6060" font-size="9" font-family="monospace">bm.free()</text>
+
+  <!-- Side note -->
+  <text x="432" y="238" fill="#555" font-size="8">NO llames to_mesh() en este flujo — update_edit_mesh() es suficiente.</text>
+
+</svg>

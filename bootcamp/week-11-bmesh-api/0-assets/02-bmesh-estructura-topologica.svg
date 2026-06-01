@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 258" width="800" height="258" font-family="system-ui,-apple-system,sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="258" fill="#1A1A1A"/>
+
+  <!-- Header -->
+  <rect width="800" height="28" fill="#2E2E2E"/>
+  <text x="12" y="18" fill="#EA7600" font-size="12" font-weight="bold">BMesh — Estructura Topológica</text>
+  <text x="238" y="18" fill="#999" font-size="11">  relaciones entre BMVert, BMEdge, BMFace y BMLoop</text>
+
+  <!-- ══════ COLUMN 1: BMVert ══════ (x=16) -->
+  <rect x="16" y="36" width="180" height="200" fill="#222" rx="4" stroke="#EA7600" stroke-width="1.5"/>
+  <rect x="16" y="36" width="180" height="22" fill="#3A2200" rx="4"/>
+  <rect x="16" y="50" width="180" height="8" fill="#3A2200"/>
+  <text x="26" y="50" fill="#EA7600" font-size="11" font-weight="bold">BMVert</text>
+  <text x="26" y="64" fill="#888" font-size="9" font-family="monospace">bm.verts[i]</text>
+
+  <!-- Properties -->
+  <text x="26" y="84"  fill="#CCCCCC" font-size="9" font-family="monospace">.co        → Vector(x,y,z)</text>
+  <text x="26" y="98"  fill="#CCCCCC" font-size="9" font-family="monospace">.normal    → Vector(nx,ny,nz)</text>
+  <text x="26" y="112" fill="#CCCCCC" font-size="9" font-family="monospace">.select    → bool</text>
+  <text x="26" y="126" fill="#CCCCCC" font-size="9" font-family="monospace">.hide      → bool</text>
+  <text x="26" y="140" fill="#CCCCCC" font-size="9" font-family="monospace">.index     → int</text>
+
+  <!-- Links (connections) -->
+  <line x1="26" y1="152" x2="190" y2="152" stroke="#3A3A3A" stroke-width="0.8"/>
+  <text x="26" y="164" fill="#777" font-size="9">Conectividad:</text>
+  <text x="26" y="178" fill="#CCCCCC" font-size="9" font-family="monospace">.link_edges  → [BMEdge]</text>
+  <text x="26" y="192" fill="#CCCCCC" font-size="9" font-family="monospace">.link_faces  → [BMFace]</text>
+  <text x="26" y="206" fill="#CCCCCC" font-size="9" font-family="monospace">.link_loops  → [BMLoop]</text>
+  <text x="26" y="224" fill="#888" font-size="9">Modificar: .co.z += 0.1</text>
+
+  <!-- Arrow to BMEdge -->
+  <line x1="196" y1="148" x2="218" y2="148" stroke="#EA7600" stroke-width="1.5"/>
+  <polygon points="214,144 222,148 214,152" fill="#EA7600"/>
+
+  <!-- ══════ COLUMN 2: BMEdge ══════ (x=222) -->
+  <rect x="222" y="36" width="175" height="200" fill="#222" rx="4" stroke="#4772B3" stroke-width="1.5"/>
+  <rect x="222" y="36" width="175" height="22" fill="#1E2840" rx="4"/>
+  <rect x="222" y="50" width="175" height="8" fill="#1E2840"/>
+  <text x="232" y="50" fill="#4772B3" font-size="11" font-weight="bold">BMEdge</text>
+  <text x="232" y="64" fill="#888" font-size="9" font-family="monospace">bm.edges[i]</text>
+
+  <!-- Properties -->
+  <text x="232" y="84"  fill="#CCCCCC" font-size="9" font-family="monospace">.verts     → (BMVert,BMVert)</text>
+  <text x="232" y="98"  fill="#CCCCCC" font-size="9" font-family="monospace">.index     → int</text>
+  <text x="232" y="112" fill="#CCCCCC" font-size="9" font-family="monospace">.select    → bool</text>
+
+  <line x1="232" y1="120" x2="391" y2="120" stroke="#3A3A3A" stroke-width="0.8"/>
+  <text x="232" y="132" fill="#777" font-size="9">Cálculos:</text>
+  <text x="232" y="146" fill="#CCCCCC" font-size="9" font-family="monospace">.calc_length() → float</text>
+
+  <line x1="232" y1="154" x2="391" y2="154" stroke="#3A3A3A" stroke-width="0.8"/>
+  <text x="232" y="166" fill="#777" font-size="9">Topología:</text>
+  <text x="232" y="180" fill="#CCCCCC" font-size="9" font-family="monospace">.is_manifold  → bool</text>
+  <text x="232" y="194" fill="#CCCCCC" font-size="9" font-family="monospace">.is_boundary  → bool</text>
+  <text x="232" y="208" fill="#CCCCCC" font-size="9" font-family="monospace">.link_faces → [BMFace]</text>
+  <text x="232" y="222" fill="#888" font-size="9">manifold = exactamente 2 faces</text>
+
+  <!-- Arrow to BMFace -->
+  <line x1="397" y1="148" x2="417" y2="148" stroke="#4772B3" stroke-width="1.5"/>
+  <polygon points="413,144 421,148 413,152" fill="#4772B3"/>
+
+  <!-- ══════ COLUMN 3: BMFace ══════ (x=421) -->
+  <rect x="421" y="36" width="175" height="200" fill="#222" rx="4" stroke="#4A9A4A" stroke-width="1.5"/>
+  <rect x="421" y="36" width="175" height="22" fill="#182018" rx="4"/>
+  <rect x="421" y="50" width="175" height="8" fill="#182018"/>
+  <text x="431" y="50" fill="#4A9A4A" font-size="11" font-weight="bold">BMFace</text>
+  <text x="431" y="64" fill="#888" font-size="9" font-family="monospace">bm.faces[i]</text>
+
+  <!-- Properties -->
+  <text x="431" y="84"  fill="#CCCCCC" font-size="9" font-family="monospace">.verts    → [BMVert]</text>
+  <text x="431" y="98"  fill="#CCCCCC" font-size="9" font-family="monospace">.edges    → [BMEdge]</text>
+  <text x="431" y="112" fill="#CCCCCC" font-size="9" font-family="monospace">.normal   → Vector</text>
+  <text x="431" y="126" fill="#CCCCCC" font-size="9" font-family="monospace">.select   → bool</text>
+
+  <line x1="431" y1="134" x2="590" y2="134" stroke="#3A3A3A" stroke-width="0.8"/>
+  <text x="431" y="146" fill="#777" font-size="9">Cálculos:</text>
+  <text x="431" y="160" fill="#CCCCCC" font-size="9" font-family="monospace">.calc_area()       → float</text>
+  <text x="431" y="174" fill="#CCCCCC" font-size="9" font-family="monospace">.calc_perimeter()  → float</text>
+
+  <line x1="431" y1="182" x2="590" y2="182" stroke="#3A3A3A" stroke-width="0.8"/>
+  <text x="431" y="194" fill="#777" font-size="9">Loops (para UVs):</text>
+  <text x="431" y="208" fill="#CCCCCC" font-size="9" font-family="monospace">.loops → [BMLoop]</text>
+  <text x="431" y="222" fill="#888" font-size="9">1 loop = 1 vértice en esta cara</text>
+
+  <!-- Arrow to BMLoop -->
+  <line x1="596" y1="204" x2="614" y2="204" stroke="#4A9A4A" stroke-width="1.5"/>
+  <polygon points="610,200 618,204 610,208" fill="#4A9A4A"/>
+
+  <!-- ══════ COLUMN 4: BMLoop ══════ (x=618) -->
+  <rect x="618" y="36" width="166" height="200" fill="#222" rx="4" stroke="#9966CC" stroke-width="1.5"/>
+  <rect x="618" y="36" width="166" height="22" fill="#201030" rx="4"/>
+  <rect x="618" y="50" width="166" height="8" fill="#201030"/>
+  <text x="628" y="50" fill="#9966CC" font-size="11" font-weight="bold">BMLoop</text>
+  <text x="628" y="64" fill="#888" font-size="9" font-family="monospace">face.loops[i]</text>
+
+  <!-- Description -->
+  <text x="628" y="84"  fill="#C0C0C0" font-size="9">Relación vértice↔cara.</text>
+  <text x="628" y="98"  fill="#C0C0C0" font-size="9">1 vert en N caras = N loops.</text>
+
+  <line x1="628" y1="106" x2="778" y2="106" stroke="#3A3A3A" stroke-width="0.8"/>
+  <!-- Properties -->
+  <text x="628" y="118" fill="#CCCCCC" font-size="9" font-family="monospace">.vert   → BMVert</text>
+  <text x="628" y="132" fill="#CCCCCC" font-size="9" font-family="monospace">.edge   → BMEdge</text>
+  <text x="628" y="146" fill="#CCCCCC" font-size="9" font-family="monospace">.face   → BMFace</text>
+
+  <line x1="628" y1="154" x2="778" y2="154" stroke="#3A3A3A" stroke-width="0.8"/>
+  <text x="628" y="166" fill="#777" font-size="9">Layers (datos por loop):</text>
+  <!-- UV example -->
+  <rect x="628" y="172" width="152" height="30" fill="#1A1020" rx="3"/>
+  <text x="636" y="183" fill="#9966CC" font-size="8" font-family="monospace">uv = bm.loops.layers.uv[0]</text>
+  <text x="636" y="195" fill="#9966CC" font-size="8" font-family="monospace">loop[uv].uv = (0.5, 0.5)</text>
+
+  <text x="628" y="216" fill="#888" font-size="9">Acceso: for loop in face.loops:</text>
+
+</svg>
