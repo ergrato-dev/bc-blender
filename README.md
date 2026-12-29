@@ -13,6 +13,8 @@
 
 ---
 
+> 🚧 **En construcción: 11 de 36 semanas publicadas.** Hoy están disponibles las semanas 01 a 11; el resto está pendiente y su temario puede cambiar.
+
 ## Descripción
 
 Bootcamp de **36 semanas (~9 meses)** que lleva de cero a nivel Hero en Blender 5,
